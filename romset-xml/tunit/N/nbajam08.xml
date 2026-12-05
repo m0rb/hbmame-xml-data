@@ -1,0 +1,36 @@
+<software name="nbajam08" cloneof="nbajamte">
+	<description>NBA Jam Tournament Edition 2027</description>
+	<year>2026</year>
+	<publisher>bubbly-eth</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" endianness="little" size="0x100000">
+		<rom loadflag="load16_byte" name="nbajam08.uj12" offset="0x0" size="0x80000" crc="3d136ead" sha1="8819c88618cd027db12b87daaa5e641110e653fa" />
+		<rom loadflag="load16_byte" name="nbajam08.ug12" offset="0x1" size="0x80000" crc="a1800cb0" sha1="12e18bdb3104a2f9a76d7cf5b46432bc4ca44da3" />
+		</dataarea>
+		<dataarea name="adpcm:cpu" size="0x50000">
+		<rom name="l1_nba_jam_tournament_u3_sound_rom.u3" offset="0x10000" size="0x20000" crc="d4551195" sha1="e8908fbe4339fb8c93f7e74113dfd25dda1667ea" />
+		</dataarea>
+		<dataarea name="adpcm:oki" size="0x100000">
+		<rom name="nbajam08.u12" offset="0x0" size="0x80000" crc="aae180b8" sha1="620a68e828d7ebb8ffecdc4ccb994f142572db85" />
+		<rom name="nbajam08.u13" offset="0x80000" size="0x80000" crc="227defa4" sha1="be4eb271d58bbc49f1e96a9dc024a568c3dc0a92" />
+		</dataarea>
+		<dataarea name="video" size="0xc00000">
+		<rom loadflag="load32_byte" name="l1_nba_jam_tournament_game_rom_ug14.ug14" offset="0x0" size="0x80000" crc="04bb9f64" sha1="9e1a8c37e14cb6fe67f4aa3caa9022f356f1ca64" />
+		<rom loadflag="load32_byte" name="l1_nba_jam_tournament_game_rom_uj14.uj14" offset="0x1" size="0x80000" crc="b34b7af3" sha1="0abb74d2f414bc9da0380a81beb134f3a87c1a0a" />
+		<rom loadflag="load32_byte" name="l1_nba_jam_tournament_game_rom_ug19.ug19" offset="0x2" size="0x80000" crc="a8f22fbb" sha1="514208a9d6d0c8c2d7847cc02d4387eac90be659" />
+		<rom loadflag="load32_byte" name="l1_nba_jam_tournament_game_rom_uj19.uj19" offset="0x3" size="0x80000" crc="8130a8a2" sha1="f23f124024285d07d8cf822817b62e42c38b82db" />
+		<rom loadflag="load32_byte" name="nbajam08.ug16" offset="0x200000" size="0x80000" crc="0924dbf2" sha1="8002fddcc50e6ac34e7c47bc023e9c0988b9af94" />
+		<rom loadflag="load32_byte" name="nbajam08.uj16" offset="0x200001" size="0x80000" crc="3453d218" sha1="dcc8e445933a01aa4a0a7782bc0f5487eee9006d" />
+		<rom loadflag="load32_byte" name="nbajam08.ug20" offset="0x200002" size="0x80000" crc="209c9cbe" sha1="7d8b0fa923513066c9ebf8d9310013508183a989" />
+		<rom loadflag="load32_byte" name="nbajam08.uj20" offset="0x200003" size="0x80000" crc="2d91f009" sha1="c3d4c50d16495a08431b34169d2f6d1628c93f7c" />
+		<rom loadflag="load32_byte" name="nbajam08.ug17" offset="0x400000" size="0x80000" crc="89fcbdc8" sha1="4d672aaddc095a112cdb6ad7e85c5b4ab558c161" />
+		<rom loadflag="load32_byte" name="nbajam08.uj17" offset="0x400001" size="0x80000" crc="552a1668" sha1="3259135187d5765ada7fa42c218659b3b5a9bd73" />
+		<rom loadflag="load32_byte" name="nbajam08.ug22" offset="0x400002" size="0x80000" crc="de28d995" sha1="59e39773b06ce6f1a607709dde300b1e068dc1eb" />
+		<rom loadflag="load32_byte" name="nbajam08.uj22" offset="0x400003" size="0x80000" crc="a5cb33e0" sha1="594405ca285befde748374d9f5aec20c3d1deee3" />
+		<rom loadflag="load32_byte" name="nbajam08.ug18" offset="0x600000" size="0x80000" crc="3be14aa4" sha1="7361bf0c79e1e843a720170494d94d02462855ee" />
+		<rom loadflag="load32_byte" name="nbajam08.uj18" offset="0x600001" size="0x80000" crc="dda108a0" sha1="1122d6fd1f7b010517f420537d705b33bd96a99c" />
+		<rom loadflag="load32_byte" name="nbajam08.ug23" offset="0x600002" size="0x80000" crc="656f6f03" sha1="c425d4a3c51f28b7ea64ec44b3ee6a39df957bbb" />
+		<rom loadflag="load32_byte" name="nbajam08.uj23" offset="0x600003" size="0x80000" crc="789c701b" sha1="5114cc49475dc6c168c4155906fae5e761077981" />
+		</dataarea>
+	</part>
+</software>

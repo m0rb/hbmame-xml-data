@@ -1,0 +1,35 @@
+<software name="sfz3up" cloneof="sfa3">
+	<description>Street Fighter Zero 3 Upper (060525J, Backport, 2026-11-28)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x800000">
+		<rom loadflag="load16_word_swap" name="sz3upj.03c" offset="0x0" size="0x80000" crc="92cb3a6a" sha1="a4c4c81a022b19888789757350ccd16948ce7000" />
+		<rom loadflag="load16_word_swap" name="sz3upj.04c" offset="0x80000" size="0x80000" crc="a4712eca" sha1="5628e0cc9d81262613e2180e8c097b39d4a934f3" />
+		<rom loadflag="load16_word_swap" name="sz3up.05c" offset="0x100000" size="0x80000" crc="e88579d0" sha1="4fe08059aabf8f6526eb3090cc63caddf70181e0" />
+		<rom loadflag="load16_word_swap" name="sz3up.06c" offset="0x180000" size="0x80000" crc="5d665555" sha1="6ac1d1ce37c27c24e7d381928ed4cac871d27695" />
+		<rom loadflag="load16_word_swap" name="sz3up.07c" offset="0x200000" size="0x80000" crc="1c11e502" sha1="cb453a18f47c7bddba4d70b4982de388be5ce592" />
+		<rom loadflag="load16_word_swap" name="sz3upj.08c" offset="0x280000" size="0x80000" crc="afac9595" sha1="7b816b949f68befd5ca25f24fa3aca869367a107" />
+		<rom loadflag="load16_word_swap" name="sz3upj.09c" offset="0x300000" size="0x80000" crc="fb8f3604" sha1="2baac4e9d7eab92dc8edc4cb13fc1e2e69d0fa2a" />
+		<rom loadflag="load16_word_swap" name="sz3upj.10b" offset="0x380000" size="0x80000" crc="17d9e2da" sha1="c619111e55d65dee0814c0455969362886789d36" />
+		<rom loadflag="load16_word_swap" name="sz3upj.prg" offset="0x400000" size="0x400000" crc="82781793" sha1="4a110cc2d69d8357c4a84f57fc395feea1efca2f" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x88000">
+		<rom name="sz3up.01" offset="0x0" size="0x8000" crc="4fee2b31" sha1="1c382585244ae91d0d4b91deb1be44b52e1b4abe" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="sz3up.02" offset="0x28000" size="0x20000" crc="fed1a62c" sha1="54d055ccd3879c6d39936e6369ea01030c5962cb" />
+		<rom name="sz3up.z80" offset="0x48000" size="0x40000" crc="53c78b7b" sha1="3a88b938c1cbd19024df2aa8f7943deb401d0fb2" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		<rom name="sz3upj.gfx" offset="0x2000000" size="0x2000000" crc="07bfb3da" sha1="82f25ad5f43ab44e7a99f0a150350f9700608469" />
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="sfz3j.key" offset="0x0" size="0x14" crc="d30cca8d" sha1="b05869902d4d5968d5f79ed6165eb4b78e1ddcdd" />
+		</dataarea>
+		<dataarea name="qsound" size="0x2000000">
+		<rom loadflag="load16_word_swap" name="sz3.11m" offset="0x0" size="0x400000" crc="1c89eed1" sha1="649a0b0a3eb72e2e69e9fb1ac51a58b70daa39f3" />
+		<rom loadflag="load16_word_swap" name="sz3.12m" offset="0x400000" size="0x400000" crc="f392b13a" sha1="fa04ce0370144a49bd1d5acd873eef87b0dc9d15" />
+		<rom name="sz3up.snd" offset="0x800000" size="0x1800000" crc="7a7a5e0f" sha1="f41c46c1cd6f11a435778c47ca650021b21ade28" />
+		</dataarea>
+	</part>
+</software>

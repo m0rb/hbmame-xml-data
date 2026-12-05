@@ -1,0 +1,21 @@
+<software name="pulirulan">
+	<description>PuLiRuLa (Neo-Geo port, v0.2.1)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x300000">
+		<rom loadflag="load16_word_swap" name="565.p1" offset="0x0" size="0x100000" crc="905bc9ed" sha1="53876aeaaa3c696bed1508fe4b27200595db7216" />
+		<rom loadflag="load16_word_swap" name="565.p2" offset="0x100000" size="0x200000" crc="be592de5" sha1="323487830fcc0911393869e1e87c5ead873f56b5" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x200000">
+		<rom name="565.v1" offset="0x0" size="0x200000" crc="59e8b958" sha1="e819278e3cf07f596d0394bf0e9bd3634473f753" />
+		</dataarea>
+		<dataarea name="sprites" size="0x1800000">
+		<rom loadflag="load16_byte" name="565.c1" offset="0x0" size="0x800000" crc="01655436" sha1="6ff9cda38ee0f54c2cf55d12bb2bda568b3bc676" />
+		<rom loadflag="load16_byte" name="565.c2" offset="0x1" size="0x800000" crc="8482d443" sha1="4497988f7869b766c86472be007d14600b034f55" />
+		<rom loadflag="load16_byte" name="565.c3" offset="0x1000000" size="0x400000" crc="29c0be67" sha1="4ad0f251a474dd8d86cd89abf6d6d0b92ce02765" />
+		<rom loadflag="load16_byte" name="565.c4" offset="0x1000001" size="0x400000" crc="d1d8b162" sha1="05d7acb8e934245a19efe24c94e9bcad002ca679" />
+		</dataarea>
+	</part>
+</software>
