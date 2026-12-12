@@ -1,0 +1,212 @@
+<?xml version="1.0"?>
+<!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
+<softwarelist name="cps2plus_16" description="Cps2Plus_16 cartridges">
+<software name="dstlkcex" cloneof="vsav2">
+	<description>Darkstalkers Chronicle EX (970913U, 2026-12-08)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0xc00000">
+		<rom loadflag="load16_word_swap" name="dcex.03" offset="0x0" size="0x80000" crc="1c7c587a" sha1="2d39720392ac1a06e0a4b86887f698ce3e570907" />
+		<rom loadflag="load16_word_swap" name="dcex.04" offset="0x80000" size="0x80000" crc="e810d693" sha1="9b87eb9fb6cfb1def03d8aadc68866604e79430b" />
+		<rom loadflag="load16_word_swap" name="dcex.05" offset="0x100000" size="0x80000" crc="5fbed75f" sha1="d3a2e9b8524d1e2d8ddd7df6cdc674b913278eab" />
+		<rom loadflag="load16_word_swap" name="dcex.06" offset="0x180000" size="0x80000" crc="253b76ef" sha1="8ae803037f6036eec7628b5e903bba0ed38eda20" />
+		<rom loadflag="load16_word_swap" name="vs2j.07" offset="0x200000" size="0x80000" crc="8f885809" sha1="69dac07e1f483b6478f792d20a137d6a081fbea3" />
+		<rom loadflag="load16_word_swap" name="dcex.08" offset="0x280000" size="0x80000" crc="44f0ac2a" sha1="e40efa88923ed1ae96b79da25cd7f2ccc5a194b0" />
+		<rom loadflag="load16_word_swap" name="vs2j.09" offset="0x300000" size="0x80000" crc="fac3c217" sha1="0e9dd54e401e6d7c4fe81107ffd27e42ca810fcb" />
+		<rom loadflag="load16_word_swap" name="dcex.10" offset="0x380000" size="0x80000" crc="72a6633d" sha1="46b4d125772dd2809229f756a4559a4aaca9d3dd" />
+		<rom loadflag="load16_word_swap" name="dcex.prg" offset="0x400000" size="0x400000" crc="7cc9243c" sha1="90b28f7882cc2d5aa64ac889a69df46b131e2c17" />
+		<rom loadflag="load16_word_swap" name="dcex.prg2" offset="0x800000" size="0x400000" crc="8bc90260" sha1="f436031e6abc95f5af688f0cffd9c0d53e97e19b" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x108000">
+		<rom name="dcex.01" offset="0x0" size="0x8000" crc="3e720d8d" sha1="d146bf79d5526cff0b6ccfdeea53a384f56891d2" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="dcex.02" offset="0x28000" size="0x20000" crc="4d6c54ef" sha1="18d594dcb2224260f2d640802d976cc8225ef2c8" />
+		<rom name="dcex.z80" offset="0x48000" size="0x40000" crc="9556da49" sha1="4c0101f303988b17176b53700ed43f7ddd6b5d12" />
+		<rom name="dcex.z80b" offset="0x88000" size="0x80000" crc="0f966daa" sha1="905b49f5639d610739f35f218b9ea62b671e323d" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vsav2.key" offset="0x0" size="0x14" crc="289028ce" sha1="35779f0284dc15591493c8ec75ecda801148f3e0" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="vs2.11m" offset="0x0" size="0x400000" crc="d67e47b7" sha1="15a3f6779eccb10551ed94edf7e6e406a79b3de7" />
+		<rom loadflag="load16_word_swap" name="vs2.12m" offset="0x400000" size="0x400000" crc="6d020a14" sha1="e98f862fac1e357c90949768bb2646263d9981a0" />
+		<rom loadflag="load16_word_swap" name="dcex.q3" offset="0x800000" size="0x800000" crc="c86b11c6" sha1="76b56cf2c415ed48de7c3edc8e98433df37b5b64" />
+		</dataarea>
+	</part>
+</software>
+<software name="dstlkcexj" cloneof="vsav2">
+	<description>Vampire Chronicle EX (970913J, 2026-12-08)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0xc00000">
+		<rom loadflag="load16_word_swap" name="dcexj.03" offset="0x0" size="0x80000" crc="2094ba6f" sha1="dddb346ddc6c8a08966e6cd67f39e52400e24272" />
+		<rom loadflag="load16_word_swap" name="dcexj.04" offset="0x80000" size="0x80000" crc="db658406" sha1="b998cfba45e5e3323e22628553d6b6c963102b06" />
+		<rom loadflag="load16_word_swap" name="dcex.05" offset="0x100000" size="0x80000" crc="5fbed75f" sha1="d3a2e9b8524d1e2d8ddd7df6cdc674b913278eab" />
+		<rom loadflag="load16_word_swap" name="dcex.06" offset="0x180000" size="0x80000" crc="253b76ef" sha1="8ae803037f6036eec7628b5e903bba0ed38eda20" />
+		<rom loadflag="load16_word_swap" name="vs2j.07" offset="0x200000" size="0x80000" crc="8f885809" sha1="69dac07e1f483b6478f792d20a137d6a081fbea3" />
+		<rom loadflag="load16_word_swap" name="dcexj.08" offset="0x280000" size="0x80000" crc="712cb746" sha1="d6d3ef34a1b61152f51889797f81ac905a226786" />
+		<rom loadflag="load16_word_swap" name="vs2j.09" offset="0x300000" size="0x80000" crc="fac3c217" sha1="0e9dd54e401e6d7c4fe81107ffd27e42ca810fcb" />
+		<rom loadflag="load16_word_swap" name="dcex.10" offset="0x380000" size="0x80000" crc="72a6633d" sha1="46b4d125772dd2809229f756a4559a4aaca9d3dd" />
+		<rom loadflag="load16_word_swap" name="dcexj.prg" offset="0x400000" size="0x400000" crc="94d3b122" sha1="4b8eca1101782a2439ac41b1dd4b9925b465c9e6" />
+		<rom loadflag="load16_word_swap" name="dcexj.prg2" offset="0x800000" size="0x400000" crc="d2404efc" sha1="818f547ffe2393196b1ab06df26c429b6b3e2b4a" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x108000">
+		<rom name="dcex.01" offset="0x0" size="0x8000" crc="3e720d8d" sha1="d146bf79d5526cff0b6ccfdeea53a384f56891d2" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="dcex.02" offset="0x28000" size="0x20000" crc="4d6c54ef" sha1="18d594dcb2224260f2d640802d976cc8225ef2c8" />
+		<rom name="dcex.z80" offset="0x48000" size="0x40000" crc="9556da49" sha1="4c0101f303988b17176b53700ed43f7ddd6b5d12" />
+		<rom name="dcex.z80b" offset="0x88000" size="0x80000" crc="0f966daa" sha1="905b49f5639d610739f35f218b9ea62b671e323d" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vsav2.key" offset="0x0" size="0x14" crc="289028ce" sha1="35779f0284dc15591493c8ec75ecda801148f3e0" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="vs2.11m" offset="0x0" size="0x400000" crc="d67e47b7" sha1="15a3f6779eccb10551ed94edf7e6e406a79b3de7" />
+		<rom loadflag="load16_word_swap" name="vs2.12m" offset="0x400000" size="0x400000" crc="6d020a14" sha1="e98f862fac1e357c90949768bb2646263d9981a0" />
+		<rom loadflag="load16_word_swap" name="dcex.q3" offset="0x800000" size="0x800000" crc="c86b11c6" sha1="76b56cf2c415ed48de7c3edc8e98433df37b5b64" />
+		</dataarea>
+	</part>
+</software>
+<software name="vhunt2s02" cloneof="vhunt2">
+	<description>Night Warriors 2 Arrange (970929J, English, 2026-12-07)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x800000">
+		<rom loadflag="load16_word_swap" name="c75s02.p1" offset="0x0" size="0x80000" crc="0f0b1d71" sha1="28d30c4b5e17dac4b3d047260488760c8ceac7e0" />
+		<rom loadflag="load16_word_swap" name="c75s02.p2" offset="0x80000" size="0x80000" crc="c57e024e" sha1="1b9d1f051adfc24b15f3059a7db9f05530bcdb3a" />
+		<rom loadflag="load16_word_swap" name="c75s02.p3" offset="0x100000" size="0x80000" crc="87edf306" sha1="4ad190abe8d7f24dd6ffc0e270b738f0c88d10bc" />
+		<rom loadflag="load16_word_swap" name="c75s02.p4" offset="0x180000" size="0x80000" crc="94118a84" sha1="6350de4c75e257cb8c078788029119833b78de79" />
+		<rom loadflag="load16_word_swap" name="c75s02.p5" offset="0x200000" size="0x80000" crc="a324ffeb" sha1="9732792cc601f304e84f25539b3f4d0dfe8b4a9a" />
+		<rom loadflag="load16_word_swap" name="c75s02.p6" offset="0x280000" size="0x80000" crc="72f7271d" sha1="ef43cfeb0548f0df712d259ace3951870e271986" />
+		<rom loadflag="load16_word_swap" name="c75s02.p7" offset="0x300000" size="0x80000" crc="f3159a3a" sha1="7c2ffb325aeee514971ace282b8cfff0739ccc20" />
+		<rom loadflag="load16_word_swap" name="c75s02.p8" offset="0x380000" size="0x80000" crc="ecd2d939" sha1="80721e15f49a6a02d216c1018e9ba158135006b5" />
+		<rom loadflag="load16_word_swap" name="c75s02.p9" offset="0x400000" size="0x400000" crc="d3b5ce53" sha1="a8d252d6b4ac845c008630b082219353f94f0baf" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x88000">
+		<rom name="c75s02.m1" offset="0x0" size="0x8000" crc="446a8e7f" sha1="8064816ceb299b3e6d1f441ee52ce97c4c51618a" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="c75s02.m2" offset="0x28000" size="0x20000" crc="7c4fae46" sha1="eea4f0fd0ac3db214362683e080c9dd9b0adcb28" />
+		<rom name="c75s02.m3" offset="0x48000" size="0x40000" crc="488a0886" sha1="37eda8a324a4774850a632ca58bb71413f4046ae" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vhunt2.key" offset="0x0" size="0x14" crc="61306b20" sha1="f72cf44837f6d934dd6bc877c3c98db388e72a67" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="c75.q1" offset="0x0" size="0x400000" crc="38922efd" sha1="8cfb36bdce3a524d0a81fec12ca0cba82222fa30" />
+		<rom loadflag="load16_word_swap" name="c75.q2" offset="0x400000" size="0x400000" crc="6e2430af" sha1="b475faf943bec4171ba0130f287e1948743ca273" />
+		<rom loadflag="load16_word_swap" name="c75s02.q3" offset="0x800000" size="0x800000" crc="24813909" sha1="c2bd3606eed2277764553d8c75729667dfe27b99" />
+		</dataarea>
+	</part>
+</software>
+<software name="vhunt2s03" cloneof="vhunt2">
+	<description>Vampire Hunter 2 Arrange (970929J, 2026-12-07)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x800000">
+		<rom loadflag="load16_word_swap" name="c75s03.p1" offset="0x0" size="0x80000" crc="8ba248c5" sha1="99bebbe92e9f6e2428f921425b1d6cc9b36a6cab" />
+		<rom loadflag="load16_word_swap" name="c75s03.p2" offset="0x80000" size="0x80000" crc="1f354b44" sha1="999cadb1f7c604f830712e7e70c8323030794e7a" />
+		<rom loadflag="load16_word_swap" name="c75s03.p3" offset="0x100000" size="0x80000" crc="87edf306" sha1="4ad190abe8d7f24dd6ffc0e270b738f0c88d10bc" />
+		<rom loadflag="load16_word_swap" name="c75s03.p4" offset="0x180000" size="0x80000" crc="94118a84" sha1="6350de4c75e257cb8c078788029119833b78de79" />
+		<rom loadflag="load16_word_swap" name="c75s03.p5" offset="0x200000" size="0x80000" crc="a324ffeb" sha1="9732792cc601f304e84f25539b3f4d0dfe8b4a9a" />
+		<rom loadflag="load16_word_swap" name="c75s03.p6" offset="0x280000" size="0x80000" crc="1c9f891b" sha1="6b1ddab6f38b60429307393d2dabd5c686438a1f" />
+		<rom loadflag="load16_word_swap" name="c75s03.p7" offset="0x300000" size="0x80000" crc="f3159a3a" sha1="7c2ffb325aeee514971ace282b8cfff0739ccc20" />
+		<rom loadflag="load16_word_swap" name="c75s03.p8" offset="0x380000" size="0x80000" crc="ecd2d939" sha1="80721e15f49a6a02d216c1018e9ba158135006b5" />
+		<rom loadflag="load16_word_swap" name="c75s03.p9" offset="0x400000" size="0x400000" crc="b36a212c" sha1="81d4501e5684a46702bae67d7548727d85584f74" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x88000">
+		<rom name="c75s03.m1" offset="0x0" size="0x8000" crc="446a8e7f" sha1="8064816ceb299b3e6d1f441ee52ce97c4c51618a" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="c75s03.m2" offset="0x28000" size="0x20000" crc="7c4fae46" sha1="eea4f0fd0ac3db214362683e080c9dd9b0adcb28" />
+		<rom name="c75s03.m3" offset="0x48000" size="0x40000" crc="488a0886" sha1="37eda8a324a4774850a632ca58bb71413f4046ae" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vhunt2.key" offset="0x0" size="0x14" crc="61306b20" sha1="f72cf44837f6d934dd6bc877c3c98db388e72a67" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="c75.q1" offset="0x0" size="0x400000" crc="38922efd" sha1="8cfb36bdce3a524d0a81fec12ca0cba82222fa30" />
+		<rom loadflag="load16_word_swap" name="c75.q2" offset="0x400000" size="0x400000" crc="6e2430af" sha1="b475faf943bec4171ba0130f287e1948743ca273" />
+		<rom loadflag="load16_word_swap" name="c75s03.q3" offset="0x800000" size="0x800000" crc="24813909" sha1="c2bd3606eed2277764553d8c75729667dfe27b99" />
+		</dataarea>
+	</part>
+</software>
+<software name="vsavs01" cloneof="vsav">
+	<description>Vampire Savior Arrange (970519J, English, 2026-12-07)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x800000">
+		<rom loadflag="load16_word_swap" name="c71s01.p1" offset="0x0" size="0x80000" crc="33aaf198" sha1="6bbfe3c3c31b267751253b51f8846244f316702f" />
+		<rom loadflag="load16_word_swap" name="c71s01.p2" offset="0x80000" size="0x80000" crc="2ac53b27" sha1="b179017c422be8f5ceaef4350ce0d61762afdb80" />
+		<rom loadflag="load16_word_swap" name="c71s01.p3" offset="0x100000" size="0x80000" crc="2b02f280" sha1="044e6a1f6d26402deaa12f04b6d4c464fc19f273" />
+		<rom loadflag="load16_word_swap" name="c71j.p4" offset="0x180000" size="0x80000" crc="2c4297e0" sha1="3a7103456ba3937f63c28dd42020cac1955b5741" />
+		<rom loadflag="load16_word_swap" name="c71s01.p5" offset="0x200000" size="0x80000" crc="fd4c6caa" sha1="d7c01f19d0fa20511d7f3b8573218f8d541d7823" />
+		<rom loadflag="load16_word_swap" name="c71j.p6" offset="0x280000" size="0x80000" crc="5773e5c9" sha1="551afc5d921f9ef1fe928ca83d072b6a6105ab0e" />
+		<rom loadflag="load16_word_swap" name="c71s01.p7" offset="0x300000" size="0x80000" crc="6428a025" sha1="1b683535e6d5f4ff81f66bbdf770e32a681d00cb" />
+		<rom loadflag="load16_word_swap" name="c71s01.p8" offset="0x380000" size="0x80000" crc="4a292380" sha1="27b0c5bd3d3c7bd257c603743378a5ebe911d2eb" />
+		<rom loadflag="load16_word_swap" name="c71s01.p9" offset="0x400000" size="0x400000" crc="e216e8fe" sha1="41f8b48f69bd0363ec5375ca67cea29ab230924b" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x88000">
+		<rom name="c71s01.m1" offset="0x0" size="0x8000" crc="b866c03c" sha1="424bd8d86aad9b5c626cd9768bd21cd24bb6b453" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="c71.m2" offset="0x28000" size="0x20000" crc="cc09faa1" sha1="2962ef0ceaf7e7279de3c421ea998763330eb43e" />
+		<rom name="c71s01.m3" offset="0x48000" size="0x40000" crc="ad73c4e2" sha1="47c05ab30e78807b24d3d0246b14ec2f7259733d" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vsavj.key" offset="0x0" size="0x14" crc="36d28ab8" sha1="7de11dbe4a7ea0e8b68ab332f80e32cb6c1bf48e" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="c71.q1" offset="0x0" size="0x400000" crc="e80e956e" sha1="74181fca4b764fb3c56ceef2cb4c6fd6c18ec4b6" />
+		<rom loadflag="load16_word_swap" name="c71.q2" offset="0x400000" size="0x400000" crc="9cd71557" sha1="7059db25698a0b286314c5961c618f6d2e6f24a1" />
+		<rom loadflag="load16_word_swap" name="c71s01.q3" offset="0x800000" size="0x800000" crc="fd3a78ec" sha1="6425997620ab41a857668534aa8b42ba836da1d4" />
+		</dataarea>
+	</part>
+</software>
+<software name="vsavs02" cloneof="vsav">
+	<description>Vampire Savior Arrange (970519J, 2026-12-07)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x800000">
+		<rom loadflag="load16_word_swap" name="c71s02.p1" offset="0x0" size="0x80000" crc="05a12c78" sha1="671d563428b6071d6681801f58e43ee4f8b4a6b3" />
+		<rom loadflag="load16_word_swap" name="c71s02.p2" offset="0x80000" size="0x80000" crc="2ac3ba3d" sha1="66deb68427bfe6a6815101a9c798d24a16df9ee9" />
+		<rom loadflag="load16_word_swap" name="c71s02.p3" offset="0x100000" size="0x80000" crc="2b02f280" sha1="044e6a1f6d26402deaa12f04b6d4c464fc19f273" />
+		<rom loadflag="load16_word_swap" name="c71j.p4" offset="0x180000" size="0x80000" crc="2c4297e0" sha1="3a7103456ba3937f63c28dd42020cac1955b5741" />
+		<rom loadflag="load16_word_swap" name="c71s02.p5" offset="0x200000" size="0x80000" crc="0289e348" sha1="dd65563b9de0e42a417a1721e23f173beb99c359" />
+		<rom loadflag="load16_word_swap" name="c71j.p6" offset="0x280000" size="0x80000" crc="5773e5c9" sha1="551afc5d921f9ef1fe928ca83d072b6a6105ab0e" />
+		<rom loadflag="load16_word_swap" name="c71s02.p7" offset="0x300000" size="0x80000" crc="6428a025" sha1="1b683535e6d5f4ff81f66bbdf770e32a681d00cb" />
+		<rom loadflag="load16_word_swap" name="c71s02.p8" offset="0x380000" size="0x80000" crc="4a292380" sha1="27b0c5bd3d3c7bd257c603743378a5ebe911d2eb" />
+		<rom loadflag="load16_word_swap" name="c71s02.p9" offset="0x400000" size="0x400000" crc="a7ff20c0" sha1="0524ca707dd68fe3a58ecb2fe6da8e057857a284" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x88000">
+		<rom name="c71s02.m1" offset="0x0" size="0x8000" crc="b866c03c" sha1="424bd8d86aad9b5c626cd9768bd21cd24bb6b453" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="c71.m2" offset="0x28000" size="0x20000" crc="cc09faa1" sha1="2962ef0ceaf7e7279de3c421ea998763330eb43e" />
+		<rom name="c71s02.m3" offset="0x48000" size="0x40000" crc="ad73c4e2" sha1="47c05ab30e78807b24d3d0246b14ec2f7259733d" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vsavj.key" offset="0x0" size="0x14" crc="36d28ab8" sha1="7de11dbe4a7ea0e8b68ab332f80e32cb6c1bf48e" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="c71.q1" offset="0x0" size="0x400000" crc="e80e956e" sha1="74181fca4b764fb3c56ceef2cb4c6fd6c18ec4b6" />
+		<rom loadflag="load16_word_swap" name="c71.q2" offset="0x400000" size="0x400000" crc="9cd71557" sha1="7059db25698a0b286314c5961c618f6d2e6f24a1" />
+		<rom loadflag="load16_word_swap" name="c71s02.q3" offset="0x800000" size="0x800000" crc="fd3a78ec" sha1="6425997620ab41a857668534aa8b42ba836da1d4" />
+		</dataarea>
+	</part>
+</software>
+</softwarelist>

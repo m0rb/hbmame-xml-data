@@ -1,0 +1,20 @@
+<software name="rastann">
+	<description>Rastan (Neo-Geo port, v1.0.5)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="567.p1" offset="0x0" size="0x100000" crc="b99ffedd" sha1="cbf1aa8d966453333f6a564f84571b58a7c94487" />
+		<rom loadflag="load16_word_swap" name="567.p2" offset="0x100000" size="0x100000" crc="62ae8d1f" sha1="b26667627dae93d092e666f6c978b9aec792001e" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="567.v1" offset="0x0" size="0x800000" crc="aef8080d" sha1="4ee26aaf5d2fb0824eeb8f23447642f93e4f0d17" />
+		<rom name="567.v2" offset="0x800000" size="0x800000" crc="5c9e86d5" sha1="253795d1d4370c909c584f2277dccd2322d3a0f3" />
+		</dataarea>
+		<dataarea name="sprites" size="0x800000">
+		<rom loadflag="load16_byte" name="567.c1" offset="0x0" size="0x400000" crc="456b178f" sha1="7146ac159d8486376749d13bd60aa758d63994a2" />
+		<rom loadflag="load16_byte" name="567.c2" offset="0x1" size="0x400000" crc="40e7dc9c" sha1="2bae42288c53945028baf40c212dcf1e5b3635bb" />
+		</dataarea>
+	</part>
+</software>

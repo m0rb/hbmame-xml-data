@@ -1,0 +1,11 @@
+<software name="sd_tigeroad">
+	<description>Tiger Road (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>PepAlacant</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0xd61000">
+		<rom name="tigeroad.neo" offset="0x0" size="0xd61000" crc="ce27c749" sha1="8d20066dbecddc66d7c41ab4e0bbd0d2f264138f" />
+		</dataarea>
+	</part>
+</software>

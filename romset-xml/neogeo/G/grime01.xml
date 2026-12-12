@@ -1,0 +1,15 @@
+<software name="grime01">
+	<description>Grime 68000 (alternate roms)</description>
+	<year>2026</year>
+	<publisher>Stuey</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom loadflag="load16_word_swap" name="517.p1" offset="0x0" size="0x80000" crc="e42ed460" sha1="6e9e413fd67bb8b07ff2233adaa736f8f0e7510e" />
+		</dataarea>
+		<dataarea name="sprites" size="0x200000">
+		<rom loadflag="load16_byte" name="499.c1" offset="0x0" size="0x100000" crc="479543cf" sha1="772690c872632320133a799aa41f6e68a8d07a4c" />
+		<rom loadflag="load16_byte" name="499.c2" offset="0x1" size="0x100000" crc="1f6431d5" sha1="7c90d6ec9df9e6223a066c338b7a7886071370cf" />
+		</dataarea>
+	</part>
+</software>

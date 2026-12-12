@@ -1,0 +1,18 @@
+<software name="psychosn">
+	<description>Psycho Soldier (Neo-Geo port, v1.0.0)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom loadflag="load16_word_swap" name="568.p1" offset="0x0" size="0x100000" crc="87a9cfc2" sha1="88f3596a0bc40f1b5f879dda71a7b03e0496c92e" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="568.v1" offset="0x0" size="0x1000000" crc="640f5c95" sha1="943b21039dbe1c85b2aac096f493abc4ce5f4f94" />
+		</dataarea>
+		<dataarea name="sprites" size="0x800000">
+		<rom loadflag="load16_byte" name="568.c1" offset="0x0" size="0x400000" crc="5e50bb71" sha1="e1d4abea863a62cc708bc8e9e8f9cfd1b25c1f80" />
+		<rom loadflag="load16_byte" name="568.c2" offset="0x1" size="0x400000" crc="31daf1a2" sha1="b2f008590860708dcb3fb3faf41b91120826b614" />
+		</dataarea>
+	</part>
+</software>

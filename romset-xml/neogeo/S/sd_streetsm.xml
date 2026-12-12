@@ -1,0 +1,11 @@
+<software name="sd_streetsm">
+	<description>Street Smart (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>PepAlacant</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0xa61000">
+		<rom name="streetsm.neo" offset="0x0" size="0xa61000" crc="548e5612" sha1="b84533d60ca4f7d2ae2f975eeb323fb91b71bc26" />
+		</dataarea>
+	</part>
+</software>

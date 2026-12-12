@@ -1,0 +1,11 @@
+<software name="sd_pulstarx">
+	<description>Pulstar X</description>
+	<year>2026</year>
+	<publisher>Nasprich</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x4241000">
+		<rom name="pulstarx.neo" offset="0x0" size="0x4241000" crc="b22f90b0" sha1="3f72474efd62ce6eaba640104c64b89ee3752148" />
+		</dataarea>
+	</part>
+</software>

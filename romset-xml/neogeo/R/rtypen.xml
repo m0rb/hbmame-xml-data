@@ -1,0 +1,19 @@
+<software name="rtypen">
+	<description>R-Type (Neo-Geo port, v1.3.4)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="547.p1" offset="0x0" size="0x100000" crc="31d0bd54" sha1="4a685e96258c67031d25d94fdfa313eee3510540" />
+		<rom loadflag="load16_word_swap" name="547.p2" offset="0x100000" size="0x100000" crc="562a0075" sha1="f881cec80062b9078ee105f58c5c46c7e184edda" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="547.v1" offset="0x0" size="0x1000000" crc="861c0f49" sha1="b4c2b28e858be8b654c8ac30d773e12ccc962a4d" />
+		</dataarea>
+		<dataarea name="sprites" size="0x800000">
+		<rom loadflag="load16_byte" name="547.c1" offset="0x0" size="0x400000" crc="8e058ce9" sha1="a47e7a7d3ecaffc897e8df5a0b6fc2fea392c69e" />
+		<rom loadflag="load16_byte" name="547.c2" offset="0x1" size="0x400000" crc="660ab6f3" sha1="d6047df913c7e63cc224510a3748a46254eead72" />
+		</dataarea>
+	</part>
+</software>

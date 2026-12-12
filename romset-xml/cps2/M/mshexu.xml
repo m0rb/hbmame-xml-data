@@ -1,0 +1,31 @@
+<software name="mshexu" cloneof="msh">
+	<description>Marvel Super Heroes EX (951117U, 2026-11-29)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_word_swap" name="mshexu.03g" offset="0x0" size="0x80000" crc="c7953d04" sha1="4a51b038d14216264dfc30535de680e909f10dbc" />
+		<rom loadflag="load16_word_swap" name="mshexu.04g" offset="0x80000" size="0x80000" crc="5457c1b8" sha1="8c8e86652784645397902e4ebe675bfd1a808757" />
+		<rom loadflag="load16_word_swap" name="mshexu.05a" offset="0x100000" size="0x80000" crc="1aac2a1a" sha1="89fc2a22a542766ea4ee2b52b1f6f435b6d8c7f0" />
+		<rom loadflag="load16_word_swap" name="mshexu.06b" offset="0x180000" size="0x80000" crc="b2903199" sha1="c9c7720db3b0d233c2d9c4dcca0e594745b39f80" />
+		<rom loadflag="load16_word_swap" name="msh.07a" offset="0x200000" size="0x80000" crc="c45f8e27" sha1="4d28e0782c31ce56e728ac6ef5edd10437f00637" />
+		<rom loadflag="load16_word_swap" name="mshexu.08a" offset="0x280000" size="0x80000" crc="1fc2a988" sha1="49400a9c14df49ed44b963aa173294488ac605b6" />
+		<rom loadflag="load16_word_swap" name="msh.09a" offset="0x300000" size="0x80000" crc="82ec27af" sha1="caf76268063ba91d28e8af684d60c2d71f29b9b9" />
+		<rom loadflag="load16_word_swap" name="mshexu.10b" offset="0x380000" size="0x80000" crc="b2bc3b1c" sha1="fc0d9791522b60c609a1151a46232e446352c7e8" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x50000">
+		<rom name="mshex.01" offset="0x0" size="0x8000" crc="04f35a43" sha1="20c76ce069df18a9daf7763719913925d4ec3707" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="msh.02" offset="0x28000" size="0x20000" crc="ce67d0d9" sha1="324226597cc5a11603f04085fef7715a314ecc05" />
+		</dataarea>
+		<dataarea name="gfx" size="0x2000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="mshj.key" offset="0x0" size="0x14" crc="888761ac" sha1="a1c72deedab2bafe5d594bba905a6274575b6e56" />
+		</dataarea>
+		<dataarea name="qsound" size="0x400000">
+		<rom loadflag="load16_word_swap" name="msh.11m" offset="0x0" size="0x200000" crc="37ac6d30" sha1="ec67421fbf4a08a686e76792cb35e9cbf04d022d" />
+		<rom loadflag="load16_word_swap" name="msh.12m" offset="0x200000" size="0x200000" crc="de092570" sha1="a03d0df901f6ea79685eaed67db65bee14ec29c6" />
+		</dataarea>
+	</part>
+</software>

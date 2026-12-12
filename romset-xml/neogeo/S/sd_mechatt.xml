@@ -1,0 +1,11 @@
+<software name="sd_mechatt">
+	<description>Mechanized Attack (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>PepAlacant</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x5c1000">
+		<rom name="mechatt.neo" offset="0x0" size="0x5c1000" crc="02fd75f4" sha1="370d1572ffb0df2a0303b13257b1c4601eee3ac4" />
+		</dataarea>
+	</part>
+</software>
