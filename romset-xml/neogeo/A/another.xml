@@ -1,0 +1,19 @@
+<software name="another">
+	<description>Another World (v0.12.1)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x900000">
+		<rom loadflag="load16_word_swap" name="571.p1" offset="0x0" size="0x100000" crc="0dda8860" sha1="d2fc1791a1be49c14ec003684166c938a10b9c6c" />
+		<rom loadflag="load16_word_swap" name="571.p2" offset="0x100000" size="0x800000" crc="c4ede6a2" sha1="5c1fd55e8f72fe252e9b70b047b211e7d7e8b112" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="571.v1" offset="0x0" size="0x1000000" crc="e56450fe" sha1="b9295ac553ed19e7d3ec3641b2c67ce9f0d303f5" />
+		</dataarea>
+		<dataarea name="sprites" size="0x2000000">
+		<rom loadflag="load16_byte" name="571.c1" offset="0x0" size="0x1000000" crc="563cb975" sha1="35ad150533098cea6c90401e21a1b8fc3e7f0369" />
+		<rom loadflag="load16_byte" name="571.c2" offset="0x1" size="0x1000000" crc="910148f7" sha1="b13d3394facc4fdca60d12c17f795e8d285334da" />
+		</dataarea>
+	</part>
+</software>

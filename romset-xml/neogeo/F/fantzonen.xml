@@ -1,0 +1,18 @@
+<software name="fantzonen">
+	<description>Fantasy Zone (Neo-Geo port, beta-3)</description>
+	<year>2026</year>
+	<publisher>Halebop17</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom name="569.p1" offset="0x0" size="0x100000" crc="05f0d7b5" sha1="ef297fcd23429061f1660b545585618e96b26f06" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="569.v1" offset="0x0" size="0x1000000" crc="b73546fc" sha1="c94bbc85c25317a87c6e89ef0750daa701740581" />
+		</dataarea>
+		<dataarea name="sprites" size="0x400000">
+		<rom loadflag="load16_byte" name="569.c1" offset="0x0" size="0x200000" crc="8de1ae57" sha1="3840b444dfab6da249db659ec12145e950d78327" />
+		<rom loadflag="load16_byte" name="569.c2" offset="0x1" size="0x200000" crc="148e7b4d" sha1="9b08dd0bafb07412fba06835a736ef9836bd4a73" />
+		</dataarea>
+	</part>
+</software>

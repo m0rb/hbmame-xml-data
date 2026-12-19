@@ -1,0 +1,30 @@
+<software name="ssf2tuc" cloneof="ssf2t">
+	<description>Super Street Fighter II EX: The Ultimate Championship (940223U, 2026-12-12)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_word_swap" name="sfxj.03d" offset="0x0" size="0x80000" crc="daed2584" sha1="e05cabb3df6b216998b2a1cdc880326fe2118b10" />
+		<rom loadflag="load16_word_swap" name="sfxj.04a" offset="0x80000" size="0x80000" crc="3542cb34" sha1="4dab7a52dee4064be1dbfbbfdef643930e5c975c" />
+		<rom loadflag="load16_word_swap" name="sfxj.05" offset="0x100000" size="0x80000" crc="477b0a5e" sha1="30e2981dafa13bf169dcb244dbadeaaa8e4f9539" />
+		<rom loadflag="load16_word_swap" name="sfxj.06b" offset="0x180000" size="0x80000" crc="d82480c6" sha1="e7eeaf1e205d9d8eeb21698378147539edc386ab" />
+		<rom loadflag="load16_word_swap" name="sfxj.07a" offset="0x200000" size="0x80000" crc="214661b4" sha1="68d0a98bab6254d822ee68d7314c1b2a9766a6ce" />
+		<rom loadflag="load16_word_swap" name="sfxj.08" offset="0x280000" size="0x80000" crc="f7587a54" sha1="72aa33ec06f196ae97671e2910fd5ad145686476" />
+		<rom loadflag="load16_word_swap" name="sfx.09" offset="0x300000" size="0x80000" crc="acf110a7" sha1="3ef69256236a0712a458ae76db8fcb1e0fc33190" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x50000">
+		<rom name="sfx.01" offset="0x0" size="0x8000" crc="f5b8c12c" sha1="f11d1672623800c1db48ea2aee33940a135755fe" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="sfx.02" offset="0x28000" size="0x20000" crc="0328f08c" sha1="08be688329cdaa1bb223dac3b0660b28211de516" />
+		</dataarea>
+		<dataarea name="gfx" size="0x1000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="ssf2xj.key" offset="0x0" size="0x14" crc="160d1424" sha1="187baff83b54acfdcedd9b9222a4cc768040c622" />
+		</dataarea>
+		<dataarea name="qsound" size="0x400000">
+		<rom loadflag="load16_word_swap" name="sfx.11m" offset="0x0" size="0x200000" crc="e33ef750" sha1="dfe9cbde7d4681852d764eda8ec8704e5acf5cc6" />
+		<rom loadflag="load16_word_swap" name="sfx.12m" offset="0x200000" size="0x200000" crc="a05e3aab" sha1="d4eb9cae66c74e956569fea8b815156fbd420f83" />
+		</dataarea>
+	</part>
+</software>

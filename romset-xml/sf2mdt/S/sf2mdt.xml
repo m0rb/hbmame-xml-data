@@ -1,0 +1,30 @@
+<software name="sf2mdt" cloneof="sf2ce">
+	<description>Street Fighter II&#x27;: Magic Delta Turbo (bootleg, set 1)</description>
+	<year>1992</year>
+	<publisher>bootleg</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_byte" name="c19mdt.p1" offset="0x0" size="0x80000" crc="5301b41f" sha1="6855a57b21e8c5d74e5cb18f9ce6af650d7fb422" />
+		<rom loadflag="load16_byte" name="c19mdt.p2" offset="0x1" size="0x80000" crc="c1c803f6" sha1="9fe18ae2553a63d8e4dcc20bafd5a4634f8b93c4" />
+		<rom loadflag="load16_byte" name="c19m8.p3" offset="0x100000" size="0x20000" crc="1073b7b6" sha1="81ca1eab65ceac69520584bb23a684ccb9d92f89" />
+		<rom loadflag="load16_byte" name="c19m8.p4" offset="0x100001" size="0x20000" crc="924c6ce2" sha1="676a912652bd75da5087f0c7eae047b7681a993c" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x30000">
+		<rom name="c19mdt.m1" offset="0x0" size="0x20000" crc="17d5ba8a" sha1="6ff3b8860d7e1fdee3561846f645eb4d3a8965ec" />
+		</dataarea>
+		<dataarea name="gfx" size="0x600000">
+		<rom loadflag="load16_word" name="c19mdt.c01" offset="0x0" size="0x80000" crc="896eaf48" sha1="5a13ae8b554e05eed3d5749aaf5845d499bce45b" />
+		<rom loadflag="load16_word" name="c19mdt.c02" offset="0x2" size="0x80000" crc="ef3f5be8" sha1="d4e1de7d7caf6977e48544d6701618ae70c717f9" />
+		<rom loadflag="load16_word" name="c19mdt.c03" offset="0x4" size="0x80000" crc="305dd72a" sha1="c373b517c23f3b019abb06e21f6b9ab6e1e47909" />
+		<rom loadflag="load16_word" name="c19mdt.c04" offset="0x6" size="0x80000" crc="e57f6db9" sha1="b37f95737804002ec0e237472eaacf0bc1e868e8" />
+		<rom loadflag="load16_word" name="c19mdt.c05" offset="0x200000" size="0x80000" crc="054cd5c4" sha1="07f275e118c141a84ca15a2e9edc81694af37cf2" />
+		<rom loadflag="load16_word" name="c19mdt.c06" offset="0x200002" size="0x80000" crc="818ca33d" sha1="dfb707e17c83216f8a62e905f8c7cd6d406b417b" />
+		<rom loadflag="load16_word" name="c19mdt.c07" offset="0x200004" size="0x80000" crc="87e069e8" sha1="cddd3be84f8379134590bfbbb080518f28120e49" />
+		<rom loadflag="load16_word" name="c19mdt.c08" offset="0x200006" size="0x80000" crc="5dfb44d1" sha1="08e44b8efc84f9cfc829aabf704155ddc700de76" />
+		<rom loadflag="load16_word" name="c19mdt.c09" offset="0x400000" size="0x80000" crc="34bbb3fa" sha1="7794e89258f12b17d38c3d302dc15c502a8c8eb6" />
+		<rom loadflag="load16_word" name="c19mdt.c10" offset="0x400002" size="0x80000" crc="cea6d1d6" sha1="9c953db42f0d877e43c0c239f69a00df39a18295" />
+		<rom loadflag="load16_word" name="c19mdt.c11" offset="0x400004" size="0x80000" crc="7d9f1a67" sha1="6deb7fff867c42b13a32bb11eda798cfdb4cbaa8" />
+		<rom loadflag="load16_word" name="c19mdt.c12" offset="0x400006" size="0x80000" crc="91a9a05d" sha1="5266ceddd2df925e79b4200843dec2f7aa9297b3" />
+		</dataarea>
+	</part>
+</software>

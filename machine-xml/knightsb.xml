@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
+<softwarelist name="knightsb" description="Knightsb cartridges">
+<software name="knightsb" cloneof="knights">
+	<description>Knights of the Round (bootleg)</description>
+	<year>1991</year>
+	<publisher>bootleg</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_byte" name="c18b.p1" offset="0x0" size="0x40000" crc="7fd91118" sha1="d2832b21309a467938891946d7af35d8095787a4" />
+		<rom loadflag="load16_byte" name="c18b.p2" offset="0x1" size="0x40000" crc="c9c6e720" sha1="e8a1cd73458b548e88fc49d8f659e0dc33a8e756" />
+		<rom loadflag="load16_byte" name="c18b.p5" offset="0x80000" size="0x40000" crc="af352703" sha1="7855ac65752203f45af4ef41af8c291540a1c8a8" />
+		<rom loadflag="load16_byte" name="c18b.p6" offset="0x80001" size="0x40000" crc="1eb91343" sha1="e02cfbbd7689346f14f2e3455ed17e7f0b51bad0" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x50000">
+		<rom name="c18b.m1" offset="0x0" size="0x40000" crc="bd6f9cc1" sha1="9f33cccef224d2204736a9eae761196866bd6e41" />
+		</dataarea>
+		<dataarea name="gfx" size="0x400000">
+		<rom loadflag="load16_word" name="c18.c01" offset="0x0" size="0x80000" crc="9e36c1a4" sha1="772daae74e119371dfb76fde9775bda78a8ba125" />
+		<rom loadflag="load16_word" name="c18.c03" offset="0x2" size="0x80000" crc="c5832cae" sha1="a188cf401cd3a2909b377d3059f14d22ec3b0643" />
+		<rom loadflag="load16_word" name="c18.c05" offset="0x4" size="0x80000" crc="f095be2d" sha1="0427d1574062f277a9d04440019d5638b05de561" />
+		<rom loadflag="load16_word" name="c18.c07" offset="0x6" size="0x80000" crc="179dfd96" sha1="b1844e69da7ab13474da569978d5b47deb8eb2be" />
+		<rom loadflag="load16_word" name="c18.c17" offset="0x200000" size="0x80000" crc="1f4298d2" sha1="4b162a7f649b0bcd676f8ca0c5eee9a1250d6452" />
+		<rom loadflag="load16_word" name="c18.c19" offset="0x200002" size="0x80000" crc="37fa8751" sha1="b88b39d1f08621f15a5620095aef998346fa9891" />
+		<rom loadflag="load16_word" name="c18.c21" offset="0x200004" size="0x80000" crc="0200bc3d" sha1="c900b1be2b4e49b951e5c1e3fd1e19d21b82986e" />
+		<rom loadflag="load16_word" name="c18.c23" offset="0x200006" size="0x80000" crc="0bb2b4e7" sha1="983b800925d58e4aeb4e5105f93ed5faf66d009c" />
+		</dataarea>
+	</part>
+</software>
+</softwarelist>

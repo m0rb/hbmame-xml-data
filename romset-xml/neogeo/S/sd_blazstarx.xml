@@ -1,0 +1,11 @@
+<software name="sd_blazstarx">
+	<description>Blazing Star X</description>
+	<year>2026</year>
+	<publisher>Nasprich</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x2c41000">
+		<rom name="blazstarx.neo" offset="0x0" size="0x2c41000" crc="b3146e6b" sha1="f1317d15c34cf906602325d7ba488c47f7ffad9e" />
+		</dataarea>
+	</part>
+</software>

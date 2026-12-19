@@ -1,0 +1,19 @@
+<software name="gaidenn">
+	<description>Ninja Gaiden/Shadow Warriors (Neo-Geo port, v1.0.0)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="570.p1" offset="0x0" size="0x100000" crc="1fcee80c" sha1="dcb2adcd7138d5a0fc15aae851591e5dc9129f00" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="570.v1" offset="0x0" size="0x800000" crc="43c98259" sha1="96561bd1c18349d13f6cff5828b1cc4ccaf684ca" />
+		<rom name="570.v2" offset="0x800000" size="0x800000" crc="205eb7ee" sha1="a4cb481822504c443ac0df07e75085a17cd21aac" />
+		</dataarea>
+		<dataarea name="sprites" size="0x800000">
+		<rom loadflag="load16_byte" name="570.c1" offset="0x0" size="0x400000" crc="928b96db" sha1="eccf1059c0c5a6f1205ab197d69e120cd25ea846" />
+		<rom loadflag="load16_byte" name="570.c2" offset="0x1" size="0x400000" crc="67bcd9e8" sha1="5587adb410a5394910edb0af0349502d51acc9a3" />
+		</dataarea>
+	</part>
+</software>

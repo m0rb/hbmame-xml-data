@@ -1,0 +1,31 @@
+<software name="nwarrexj" cloneof="nwarr">
+	<description>Vampire Hunter: Darkstalkers&#x27; Revenge EX (950316J, 2026-12-11)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_word_swap" name="vphexj.03f" offset="0x0" size="0x80000" crc="dfe33ad6" sha1="71d61bf5c6da9546a5874cbcd10ac3f45dcf04b0" />
+		<rom loadflag="load16_word_swap" name="vphexj.04c" offset="0x80000" size="0x80000" crc="6c6ce49c" sha1="878e3d3307390f36580fe20ff85d234016ce4426" />
+		<rom loadflag="load16_word_swap" name="vphexj.05d" offset="0x100000" size="0x80000" crc="53fd4b31" sha1="442bfbd57f352778a476761298cb79de788532ef" />
+		<rom loadflag="load16_word_swap" name="vphj.06c" offset="0x180000" size="0x80000" crc="ac3bd3d5" sha1="c0aa04c43dba2876d97d95fffd4766a28193b300" />
+		<rom loadflag="load16_word_swap" name="vphj.07b" offset="0x200000" size="0x80000" crc="0761309f" sha1="7c6f9ec4d93ea9dbd634142558baaaf170cd4c76" />
+		<rom loadflag="load16_word_swap" name="vphj.08b" offset="0x280000" size="0x80000" crc="5a5c2bf5" sha1="296c6a5a0062b58bc71a297bc8b27eea099c8518" />
+		<rom loadflag="load16_word_swap" name="vphj.09b" offset="0x300000" size="0x80000" crc="823d6d99" sha1="17be75b2ebfbf60a2141aef67c386454d23565f2" />
+		<rom loadflag="load16_word_swap" name="vphexj.10b" offset="0x380000" size="0x80000" crc="d6f73133" sha1="e3bb4927590294aa716c2b9081f610ef75629640" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x50000">
+		<rom name="vphex.01" offset="0x0" size="0x8000" crc="52c2ad70" sha1="b02a321ae3eb24b24f7f1b61ea4c34ef23b5d42a" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="vphex.02" offset="0x28000" size="0x20000" crc="03f87eea" sha1="24582363ce88c7541743c0db544f819d5ea0d412" />
+		</dataarea>
+		<dataarea name="gfx" size="0x2000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vhuntj.key" offset="0x0" size="0x14" crc="72854f68" sha1="657a4484c40a8b583abd74a8c7f0524ec6199dd2" />
+		</dataarea>
+		<dataarea name="qsound" size="0x800000">
+		<rom loadflag="load16_word_swap" name="vphex.11m" offset="0x0" size="0x400000" crc="2b697ed1" sha1="7f5df06cd2156d6e66ac6c21bb42b9bc5c1c81f6" />
+		<rom loadflag="load16_word_swap" name="vphex.12m" offset="0x400000" size="0x400000" crc="f069dd95" sha1="48e68cbc5c30fcde65b6c83fddae6030d37ffe87" />
+		</dataarea>
+	</part>
+</software>

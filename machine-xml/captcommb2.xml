@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
+<softwarelist name="captcommb2" description="Captcommb2 cartridges">
+<software name="captcommb2" cloneof="captcomm">
+	<description>Captain Commando (bootleg set 2)(bootleg with YM2151 + 2xMSM5205)</description>
+	<year>1991</year>
+	<publisher>bootleg</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_byte" name="c17b2.p1" offset="0x0" size="0x80000" crc="c3a6ed28" sha1="f79fed35f7b0dc383837a2ead846acc686dd3487" />
+		<rom loadflag="load16_byte" name="c17b2.p2" offset="0x1" size="0x80000" crc="28729335" sha1="6dd23c2d41e4e182434fe80c03d5c90785e6c0ce" />
+		<rom loadflag="load16_byte" name="c17b2.p3" offset="0x100000" size="0x40000" crc="1b526d73" sha1="3dd8dec61db4f4f5546937602a8fb01c639d72f8" />
+		<rom loadflag="load16_byte" name="c17b2.p4" offset="0x100001" size="0x40000" crc="73c99709" sha1="e122e3771b698c44fb998589af0542b1f2a3876a" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x50000">
+		<rom name="c17b2.m1" offset="0x0" size="0x40000" crc="aed2f4bd" sha1="3bd567dc350bf6ac3a349548790ad49eb5bd8307" />
+		</dataarea>
+		<dataarea name="gfx" size="0x400000">
+		<rom loadflag="load16_word" name="c17.c01" offset="0x0" size="0x80000" crc="7261d8ba" sha1="4b66292e42d20d0b79a756f0e445492ddb9c6bbc" />
+		<rom loadflag="load16_word" name="c17.c03" offset="0x2" size="0x80000" crc="6a60f949" sha1="87391ff92abaf3e451f70d789a938cffbd1fd222" />
+		<rom loadflag="load16_word" name="c17.c05" offset="0x4" size="0x80000" crc="00637302" sha1="2c554b59cceec2de67a9a4bc6281fe846d3c8cd2" />
+		<rom loadflag="load16_word" name="c17.c07" offset="0x6" size="0x80000" crc="cc87cf61" sha1="7fb1f49494cc1a08aded20754bb0cefb1c323198" />
+		<rom loadflag="load16_word" name="c17.c17" offset="0x200000" size="0x80000" crc="28718bed" sha1="dfdc4dd14dc609783bad94d608a9e9b137dea944" />
+		<rom loadflag="load16_word" name="c17.c19" offset="0x200002" size="0x80000" crc="d4acc53a" sha1="d03282ebbde362e679cc97f772aa9baf163d7606" />
+		<rom loadflag="load16_word" name="c17.c21" offset="0x200004" size="0x80000" crc="0c69f151" sha1="a170b8e568439e4a26d84376d53560e4248e4e2f" />
+		<rom loadflag="load16_word" name="c17.c23" offset="0x200006" size="0x80000" crc="1f9ebb97" sha1="023d00cb7b6a52d1b29e2052abe08ef34cb0c55c" />
+		</dataarea>
+	</part>
+</software>
+</softwarelist>

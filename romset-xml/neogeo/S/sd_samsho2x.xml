@@ -1,0 +1,11 @@
+<software name="sd_samsho2x">
+	<description>Samurai Shodown II X</description>
+	<year>2026</year>
+	<publisher>Nasprich</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x1a41000">
+		<rom name="samsho2x.neo" offset="0x0" size="0x1a41000" crc="e5ae8cf2" sha1="bcb6c2556667375163ebaf7bd4799fc5b9746462" />
+		</dataarea>
+	</part>
+</software>

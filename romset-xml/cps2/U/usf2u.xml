@@ -1,0 +1,33 @@
+<software name="usf2u" cloneof="ssf2t">
+	<description>Ultra Street Fighter II: The Final Challengers (940223U, Backport, 2026-12-12)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_word_swap" name="sfxj.03d" offset="0x0" size="0x80000" crc="0484ebc0" sha1="acad511c2d221af62650f7e6733f2a8a71e2d716" />
+		<rom loadflag="load16_word_swap" name="sfxj.04a" offset="0x80000" size="0x80000" crc="d3ea474f" sha1="ede64058924e4d36227ae55fe1fc7c09b6e71c00" />
+		<rom loadflag="load16_word_swap" name="sfxj.05" offset="0x100000" size="0x80000" crc="f4ff18f5" sha1="aa713c9e1a2eba35bf1c9b40bb262ff7e46b9ce4" />
+		<rom loadflag="load16_word_swap" name="sfxj.06b" offset="0x180000" size="0x80000" crc="413477c2" sha1="63bf120566db0c23cc726e7cdbf78428582c694f" />
+		<rom loadflag="load16_word_swap" name="sfxj.07a" offset="0x200000" size="0x80000" crc="931ab32b" sha1="9eb10944610981eef0ec2469cf113b0ef5335a4c" />
+		<rom loadflag="load16_word_swap" name="sfxj.08" offset="0x280000" size="0x80000" crc="5859ada7" sha1="3ad980092da969d7d96a03ebf601dd0dd21dbf10" />
+		<rom loadflag="load16_word_swap" name="sfx.09" offset="0x300000" size="0x80000" crc="0f9231da" sha1="f07b920bc2ae44cc12b3fded9711103d827d53b7" />
+		<rom loadflag="load16_word_swap" name="usf2.10" offset="0x380000" size="0x80000" crc="b519821c" sha1="e9cc44a1ffaca5de40ab79cdf461eb172f77648f" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x50000">
+		<rom name="sfx.01" offset="0x0" size="0x8000" crc="708508f9" sha1="3fd345c50eec9d2ac31155e0f4ab4c7f9a970cb4" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="sfx.02" offset="0x28000" size="0x20000" crc="98507e11" sha1="873609602b2da55405c52a8fbca4c7b91ee62021" />
+		</dataarea>
+		<dataarea name="gfx" size="0x2000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="ssf2xj.key" offset="0x0" size="0x14" crc="160d1424" sha1="187baff83b54acfdcedd9b9222a4cc768040c622" />
+		</dataarea>
+		<dataarea name="qsound" size="0x800000">
+		<rom loadflag="load16_word_swap" name="sfx.11m" offset="0x0" size="0x200000" crc="57d6a63d" sha1="f9c7fe9ede1f0220c0d0129b34b5b1cbeee68081" />
+		<rom loadflag="load16_word_swap" name="sfx.12m" offset="0x200000" size="0x200000" crc="b3bacd29" sha1="bdcbd97fd6fa7607a11c72742525f17243b2bbda" />
+		<rom loadflag="load16_word_swap" name="usf2.13m" offset="0x400000" size="0x200000" crc="2a2c99d2" sha1="3477c399d66fd8cd66aa442958603f0daea2b330" />
+		<rom loadflag="load16_word_swap" name="usf2.14m" offset="0x600000" size="0x200000" crc="a4d5c052" sha1="1950acb395fdbdf347e9bc0e038be8daab3478eb" />
+		</dataarea>
+	</part>
+</software>

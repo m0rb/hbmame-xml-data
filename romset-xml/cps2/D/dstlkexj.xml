@@ -1,0 +1,31 @@
+<software name="dstlkexj" cloneof="dstlk">
+	<description>Vampire: The Night Warriors EX (940705J, 2026-12-04)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_word_swap" name="vamexj.03a" offset="0x0" size="0x80000" crc="390fc7b4" sha1="78e6cf2c5d4d15c5168d5b6bf55cd4cad21c3549" />
+		<rom loadflag="load16_word_swap" name="vamexj.04b" offset="0x80000" size="0x80000" crc="88689ec0" sha1="b8c3311bd4d71616ed29069a0e212881d6b16796" />
+		<rom loadflag="load16_word_swap" name="vamex.05a" offset="0x100000" size="0x80000" crc="45304bd3" sha1="8eed8d4ed7efac8ca7c8de9596cb5134372ce4f2" />
+		<rom loadflag="load16_word_swap" name="vamex.06a" offset="0x180000" size="0x80000" crc="23afa78b" sha1="75fd2bd1b7d15ac51e2fa60c94b08463c47449b6" />
+		<rom loadflag="load16_word_swap" name="vamex.07a" offset="0x200000" size="0x80000" crc="cc6f6d00" sha1="feaa3f14959e6e6bdb0928cf0b2eb1ca897cba77" />
+		<rom loadflag="load16_word_swap" name="c53j.p6" offset="0x280000" size="0x80000" crc="4b89f41f" sha1="bd78f33a6d448655eecf7448921d282b302fa4cb" />
+		<rom loadflag="load16_word_swap" name="vamexj.09a" offset="0x300000" size="0x80000" crc="188d6ef0" sha1="6f73c6c68e67dfe6caac0206e45f0e23f36d18df" />
+		<rom loadflag="load16_word_swap" name="vamexj.10a" offset="0x380000" size="0x80000" crc="69246ff0" sha1="f2baabc74f0fbdf5f7eb76fca19413a985327a92" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x50000">
+		<rom name="vamex.01" offset="0x0" size="0x8000" crc="c6baa602" sha1="b5c56294cd4d08c696d54332d3e8d91ab26a0f62" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="c53.m2" offset="0x28000" size="0x20000" crc="cf7c97c7" sha1="109a4b56ecd59be9c3f5869de99d40619bdaef21" />
+		</dataarea>
+		<dataarea name="gfx" size="0x1400000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vampj.key" offset="0x0" size="0x14" crc="8418cc6f" sha1="e7128ac94fc7c37a64e4640db08f1769215769e5" />
+		</dataarea>
+		<dataarea name="qsound" size="0x400000">
+		<rom loadflag="load16_word_swap" name="vamex.11m" offset="0x0" size="0x200000" crc="8b25548d" sha1="5197a502c500a36afa89eacd8b96d2a49cead454" />
+		<rom loadflag="load16_word_swap" name="vamex.12m" offset="0x200000" size="0x200000" crc="816d255d" sha1="7fe50c315cb879ef9ba71aa8e4cc70e8a24a3617" />
+		</dataarea>
+	</part>
+</software>

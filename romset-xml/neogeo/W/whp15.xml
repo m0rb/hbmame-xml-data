@@ -1,0 +1,32 @@
+<software name="whp15">
+	<description>World Heroes Perfect R</description>
+	<year>2026</year>
+	<publisher>nic034</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x800000">
+		<rom loadflag="load16_word_swap" name="090s15.p1" offset="0x0" size="0x200000" crc="f4463ef8" sha1="38de2337ab71aa42b252844db062f59248c34a70" />
+		<rom loadflag="load16_word_swap" name="090s15.p2" offset="0x200000" size="0x600000" crc="2c1f80cc" sha1="124b236d7488059a84bd7b6d04a88b0d8256fb40" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x800000">
+		<rom name="090.v1" offset="0x0" size="0x200000" crc="30cf2709" sha1="d1845033f16de2470afd3858ee0efb45176d9ed7" />
+		<rom name="064.v2" offset="0x200000" size="0x200000" crc="b6527edd" sha1="2bcf5bfa6e117cf4a3728a5e5f5771313c93f22a" />
+		<rom name="090.v3" offset="0x400000" size="0x200000" crc="1908a7ce" sha1="78f31bcfea33eb94752bbf5226c481baec1af5ac" />
+		<rom name="090s15.v4" offset="0x600000" size="0x200000" crc="c3492a4a" sha1="7771f3debc6aa29ab0f90fccedefee791354ee66" />
+		</dataarea>
+		<dataarea name="sprites" size="0x3000000">
+		<rom loadflag="load16_byte" name="090.c1" offset="0x0" size="0x400000" crc="cd30ed9b" sha1="839c20f7ff31251acc875ae402b5d267e55510c7" />
+		<rom loadflag="load16_byte" name="090.c2" offset="0x1" size="0x400000" crc="10eed5ee" sha1="12131b1c8c017ea77a98c044b392a5db6aad0143" />
+		<rom loadflag="load16_byte" name="090s15.c3" offset="0x800000" size="0x400000" crc="43806f7a" sha1="2050c70d728eb8d3d30566febaf3e023b00dae81" />
+		<rom loadflag="load16_byte" name="090s15.c4" offset="0x800001" size="0x400000" crc="8fb91254" sha1="1cdc24130966b2aa37ef93c08cdcb9f2e795eb08" />
+		<rom loadflag="load16_byte" name="090s15.c5" offset="0x1000000" size="0x400000" crc="b009bbbf" sha1="6d5b9f3d145969a5e6e30d52942b9918aff638ac" />
+		<rom loadflag="load16_byte" name="090s15.c6" offset="0x1000001" size="0x400000" crc="1fb8f781" sha1="21c8f686ea94b682404f4523a40b66b99226a361" />
+		<rom loadflag="load16_byte" name="090s15.c7" offset="0x1800000" size="0x400000" crc="26749767" sha1="329c45e6ff7e05db233632c885b948504a70ede1" />
+		<rom loadflag="load16_byte" name="090s15.c8" offset="0x1800001" size="0x400000" crc="4dc96b24" sha1="5a776b8895b8d4013459b4101959f126d972fd96" />
+		<rom loadflag="load16_byte" name="090s15.c9" offset="0x2000000" size="0x400000" crc="88e6c759" sha1="d4911c18fc75ba42b337d1cad612d05fdccfa671" />
+		<rom loadflag="load16_byte" name="090s15.c10" offset="0x2000000" size="0x400000" crc="d463be19" sha1="51fe67d564e9ed7756766dec2c5d4c24e50a6e61" />
+		<rom loadflag="load16_byte" name="090s15.c11" offset="0x2800000" size="0x400000" crc="438ff3bd" sha1="506d0de27358eb71dfaa02c87d3af43a13c61175" />
+		<rom loadflag="load16_byte" name="090s15.c12" offset="0x2800000" size="0x400000" crc="e69bf203" sha1="1b9e824ad0365e1a8a440c649b22ce2df708f469" />
+		</dataarea>
+	</part>
+</software>

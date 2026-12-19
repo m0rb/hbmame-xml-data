@@ -1,0 +1,18 @@
+<software name="ssridersn">
+	<description>Sunset Riders (Neo-Geo port, v1.7.2)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="550.p1" offset="0x0" size="0x100000" crc="d2775a82" sha1="40ce394d6952134a9035e8a20f1125533f98a8a1" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0xe00000">
+		<rom name="550.v1" offset="0x0" size="0xe00000" crc="2fcc9c3e" sha1="b82c3c960702c30bb5769e3ca912f41057c665d6" />
+		</dataarea>
+		<dataarea name="sprites" size="0x2000000">
+		<rom loadflag="load16_byte" name="550.c1" offset="0x0" size="0x1000000" crc="64fdf861" sha1="0f7990d1226e67fd85724b293952d6cb2b4c3c40" />
+		<rom loadflag="load16_byte" name="550.c2" offset="0x1" size="0x1000000" crc="60707a30" sha1="9c0307dfe0804784358d8c14932ed7a48e3e6f2f" />
+		</dataarea>
+	</part>
+</software>

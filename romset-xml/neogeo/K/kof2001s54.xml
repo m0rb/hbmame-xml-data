@@ -1,0 +1,38 @@
+<software name="kof2001s54">
+	<description>Kof2001 (All Rugal, 2026-11-19)</description>
+	<year>2026</year>
+	<publisher>El Mundo</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x600000">
+		<rom loadflag="load16_word_swap" name="262s54.p1" offset="0x0" size="0x100000" crc="bb58f1ae" sha1="ebb7ce2a24fc57fea7fb76a5946a3fa59c8ab045" />
+		<rom loadflag="load16_word_swap" name="262s54.p2" offset="0x100000" size="0x500000" crc="44fd0e66" sha1="4e14d6317f75f81a72e0adca494e91f7acb528d6" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x2000000">
+		<rom name="262s54.v1" offset="0x0" size="0x400000" crc="10b9c7a9" sha1="03ec6e1a9a6f6cd398a92991f1cc8dd90a8eef46" />
+		<rom name="262s54.v2" offset="0x400000" size="0x400000" crc="01eaf63b" sha1="0ea595b483f3a5588d80d44624925ac31749f4bd" />
+		<rom name="262s52.v3" offset="0x800000" size="0x400000" crc="5dd46eb9" sha1="7e3735b7e9fddb3d47a8eac57f02b9666e475bd0" />
+		<rom name="262s53.v4" offset="0xc00000" size="0x400000" crc="ec4f6283" sha1="a7b30695a6440537da12dfbe7821313d8a141a04" />
+		<rom name="262s53.v5" offset="0x1000000" size="0x400000" crc="400b7714" sha1="f4169acff5a3c0ddfa97a4e7e9c6cbf2e27312f3" />
+		<rom name="262s54.v6" offset="0x1400000" size="0x400000" crc="b86cafba" sha1="713498e2f9618ca288d6f06cf2106fc3bee7ca2f" />
+		<rom name="262s53.v7" offset="0x1800000" size="0x400000" crc="be5c5485" sha1="75df6ff586b94843a8cd6663b21e8809a65e5073" />
+		<rom name="262s53.v8" offset="0x1c00000" size="0x400000" crc="8f1137ac" sha1="7e856dc2d7ee54a442c708a3d97c5484b8a46b4b" />
+		</dataarea>
+		<dataarea name="sprites" size="0x8000000">
+		<rom loadflag="load16_byte" name="262s54.c1" offset="0x0" size="0x800000" crc="039cdb75" sha1="5fd854ab9030fdf424a90bb0aa51ce1c5e943835" />
+		<rom loadflag="load16_byte" name="262s54.c2" offset="0x1" size="0x800000" crc="de657995" sha1="a57689b17e6a286fc47d45b6301d72ba3ba49f1f" />
+		<rom loadflag="load16_byte" name="262s54.c3" offset="0x1000000" size="0x800000" crc="a8c1d052" sha1="bac9fd35cb5a54451080af184b6208820f837de1" />
+		<rom loadflag="load16_byte" name="262s54.c4" offset="0x1000001" size="0x800000" crc="02f96b96" sha1="d49854e5190db20517266176225fa38895410e01" />
+		<rom loadflag="load16_byte" name="262s54.c5" offset="0x2000000" size="0x800000" crc="5b9cb054" sha1="d152c81b1d9e159ee7dc8dfedf89a5ec5ae4640e" />
+		<rom loadflag="load16_byte" name="262s54.c6" offset="0x2000001" size="0x800000" crc="ebda12fa" sha1="5b99f10cbafa7adec3d1c1b064927661313aae4a" />
+		<rom loadflag="load16_byte" name="262s54.c7" offset="0x3000000" size="0x800000" crc="7c5f5f4c" sha1="805452355ed3340b71a5f84273275ac8b4f082b7" />
+		<rom loadflag="load16_byte" name="262s54.c8" offset="0x3000001" size="0x800000" crc="76e1f285" sha1="ef2dcb0b541f4e5984259fdca6d01a86ebdbfb5e" />
+		<rom loadflag="load16_byte" name="262s54.c9" offset="0x4000000" size="0x800000" crc="0ff6809c" sha1="9a031b9d826d11ba39eca52fc373299d66d36478" />
+		<rom loadflag="load16_byte" name="262s54.c10" offset="0x4000001" size="0x800000" crc="f0c32fee" sha1="b5eded7e2d14f470dcfbe9b80cc379d6d994ba4e" />
+		<rom loadflag="load16_byte" name="262s53.c11" offset="0x5000000" size="0x800000" crc="8755a7d9" sha1="09aabd0aa5db1d64fd11e67565e976ba20d04c99" />
+		<rom loadflag="load16_byte" name="262s53.c12" offset="0x5000001" size="0x800000" crc="1128bf68" sha1="29dd2b5eefdfeb52a68d4ea27a9f88873aeca905" />
+		<rom loadflag="load16_byte" name="262s53.c13" offset="0x6000000" size="0x800000" crc="b08afd07" sha1="49a473a47ff1c72b9d9159b0c3fb81789e6b34e6" />
+		<rom loadflag="load16_byte" name="262s53.c14" offset="0x6000001" size="0x800000" crc="4f785581" sha1="1321b21eaa889d3e23857934eda65fb528668485" />
+		</dataarea>
+	</part>
+</software>

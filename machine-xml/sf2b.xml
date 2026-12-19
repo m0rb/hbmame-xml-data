@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
+<softwarelist name="sf2b" description="Sf2B cartridges">
+<software name="sf2b" cloneof="sf2">
+	<description>Street Fighter II: The World Warrior (bootleg)</description>
+	<year>1992</year>
+	<publisher>bootleg</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x400000">
+		<rom loadflag="load16_word_swap" name="c14b.p1" offset="0x0" size="0x100000" crc="1d15bc7a" sha1="834627545f191f39de6beb008c89623f2b88c13b" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x30000">
+		<rom name="c19mdta.m1" offset="0x0" size="0x20000" crc="d5bee9cc" sha1="e638cb5ce7a22c18b60296a7defe8b03418da56c" />
+		</dataarea>
+		<dataarea name="gfx" size="0x600000">
+		<rom loadflag="load16_word" name="c19mdta.c01" offset="0x0" size="0x100000" crc="16289710" sha1="4f3236712b979a1eb2fa97740e32d7913cee0d0d" />
+		<rom loadflag="load16_word" name="c19mdta.c02" offset="0x2" size="0x100000" crc="fb78022e" sha1="b8974387056dd52db96b01cc4648edc814398c7e" />
+		<rom loadflag="load16_word" name="c19mdta.c05" offset="0x200000" size="0x100000" crc="0a6be48b" sha1="b7e72c94d4e3eb4a6bba6608d9b9a093c8901ad9" />
+		<rom loadflag="load16_word" name="c19mdta.c06" offset="0x200002" size="0x100000" crc="6258c7cf" sha1="4cd7519245c0aa816934a43e6743160f715d7dc2" />
+		<rom loadflag="load16_word" name="c19mdta.c09" offset="0x400000" size="0x100000" crc="9b5b09d7" sha1="698a6aab41e495bd0c37a19aee16a84f04d15797" />
+		<rom loadflag="load16_word" name="c19mdta.c10" offset="0x400002" size="0x100000" crc="9f25090e" sha1="12ff0431ef6550db446985c8914ac7d78eec6b6d" />
+		</dataarea>
+	</part>
+</software>
+</softwarelist>
