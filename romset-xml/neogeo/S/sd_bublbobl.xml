@@ -1,0 +1,11 @@
+<software name="sd_bublbobl">
+	<description>Bubble Bobble (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>PepAlacant</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0xf41000">
+		<rom name="bublbobl.neo" offset="0x0" size="0xf41000" crc="c211654c" sha1="98abebbf93e979f33fb201f72f00f1e1371d9ab0" />
+		</dataarea>
+	</part>
+</software>

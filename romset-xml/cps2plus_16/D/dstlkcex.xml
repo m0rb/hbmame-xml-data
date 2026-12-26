@@ -1,0 +1,36 @@
+<software name="dstlkcex" cloneof="vsav2">
+	<description>Darkstalkers Chronicle EX (970913U, 2026-12-08)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0xc00000">
+		<rom loadflag="load16_word_swap" name="dcex.03" offset="0x0" size="0x80000" crc="1c7c587a" sha1="2d39720392ac1a06e0a4b86887f698ce3e570907" />
+		<rom loadflag="load16_word_swap" name="dcex.04" offset="0x80000" size="0x80000" crc="e810d693" sha1="9b87eb9fb6cfb1def03d8aadc68866604e79430b" />
+		<rom loadflag="load16_word_swap" name="dcex.05" offset="0x100000" size="0x80000" crc="5fbed75f" sha1="d3a2e9b8524d1e2d8ddd7df6cdc674b913278eab" />
+		<rom loadflag="load16_word_swap" name="dcex.06" offset="0x180000" size="0x80000" crc="253b76ef" sha1="8ae803037f6036eec7628b5e903bba0ed38eda20" />
+		<rom loadflag="load16_word_swap" name="vs2j.07" offset="0x200000" size="0x80000" crc="8f885809" sha1="69dac07e1f483b6478f792d20a137d6a081fbea3" />
+		<rom loadflag="load16_word_swap" name="dcex.08" offset="0x280000" size="0x80000" crc="44f0ac2a" sha1="e40efa88923ed1ae96b79da25cd7f2ccc5a194b0" />
+		<rom loadflag="load16_word_swap" name="vs2j.09" offset="0x300000" size="0x80000" crc="fac3c217" sha1="0e9dd54e401e6d7c4fe81107ffd27e42ca810fcb" />
+		<rom loadflag="load16_word_swap" name="dcex.10" offset="0x380000" size="0x80000" crc="72a6633d" sha1="46b4d125772dd2809229f756a4559a4aaca9d3dd" />
+		<rom loadflag="load16_word_swap" name="dcex.prg" offset="0x400000" size="0x400000" crc="7cc9243c" sha1="90b28f7882cc2d5aa64ac889a69df46b131e2c17" />
+		<rom loadflag="load16_word_swap" name="dcex.prg2" offset="0x800000" size="0x400000" crc="8bc90260" sha1="f436031e6abc95f5af688f0cffd9c0d53e97e19b" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x108000">
+		<rom name="dcex.01" offset="0x0" size="0x8000" crc="3e720d8d" sha1="d146bf79d5526cff0b6ccfdeea53a384f56891d2" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="dcex.02" offset="0x28000" size="0x20000" crc="4d6c54ef" sha1="18d594dcb2224260f2d640802d976cc8225ef2c8" />
+		<rom name="dcex.z80" offset="0x48000" size="0x40000" crc="9556da49" sha1="4c0101f303988b17176b53700ed43f7ddd6b5d12" />
+		<rom name="dcex.z80b" offset="0x88000" size="0x80000" crc="0f966daa" sha1="905b49f5639d610739f35f218b9ea62b671e323d" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vsav2.key" offset="0x0" size="0x14" crc="289028ce" sha1="35779f0284dc15591493c8ec75ecda801148f3e0" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="vs2.11m" offset="0x0" size="0x400000" crc="d67e47b7" sha1="15a3f6779eccb10551ed94edf7e6e406a79b3de7" />
+		<rom loadflag="load16_word_swap" name="vs2.12m" offset="0x400000" size="0x400000" crc="6d020a14" sha1="e98f862fac1e357c90949768bb2646263d9981a0" />
+		<rom loadflag="load16_word_swap" name="dcex.q3" offset="0x800000" size="0x800000" crc="c86b11c6" sha1="76b56cf2c415ed48de7c3edc8e98433df37b5b64" />
+		</dataarea>
+	</part>
+</software>

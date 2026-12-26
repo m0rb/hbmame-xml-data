@@ -1,0 +1,11 @@
+<software name="sd_ginganin">
+	<description>Ginga Ninkyouden (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>PepAlacant</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0xc61000">
+		<rom name="ginganin.neo" offset="0x0" size="0xc61000" crc="272f842b" sha1="ae29f6091e3a3fa67736385813c1740351361ad0" />
+		</dataarea>
+	</part>
+</software>

@@ -1,0 +1,18 @@
+<software name="kurogane">
+	<description>Kurogane 2092 demo (v0.1.2)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom loadflag="load16_word_swap" name="e19.p1" offset="0x0" size="0x100000" crc="9ef8ac76" sha1="c23e4749a275d21a38da6de8404644b2f5b70f7a" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x100000">
+		<rom name="e19.v1" offset="0x0" size="0x100000" crc="5125a51a" sha1="61270013e851c6883da27dedc52171cab7e9296f" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000000">
+		<rom loadflag="load16_byte" name="e19.c1" offset="0x0" size="0x2000000" crc="54397e84" sha1="085a715e2d88ec8146a40471fa2a73e823b18a98" />
+		<rom loadflag="load16_byte" name="e19.c2" offset="0x1" size="0x2000000" crc="d5964c04" sha1="1bcd1e0f1217974cf588a132603079115e550dba" />
+		</dataarea>
+	</part>
+</software>

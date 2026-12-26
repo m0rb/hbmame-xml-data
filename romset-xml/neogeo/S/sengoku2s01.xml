@@ -1,0 +1,23 @@
+<software name="sengoku2s01">
+	<description>Sengoku 2 (Red Blood v1.18)</description>
+	<year>2026</year>
+	<publisher>Raphael-Boichot</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom loadflag="load16_word_swap" name="040s01.p1" offset="0x0" size="0x100000" crc="551e137e" sha1="178c7dea02138b02b6f3589e9bd1a109c19dcf70" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x300000">
+		<rom name="040.v1" offset="0x0" size="0x200000" crc="71cb4b5d" sha1="56d9aca1d476c19c7d0f707176a8fed53e0189b7" />
+		<rom name="040.v2" offset="0x200000" size="0x100000" crc="c5cece01" sha1="923a3377dac1919e8c3d9ab316902250caa4785f" />
+		</dataarea>
+		<dataarea name="sprites" size="0x600000">
+		<rom loadflag="load16_byte" name="040s01.c1" offset="0x0" size="0x100000" crc="7863e00c" sha1="5fc9d88bd9cacbc36716d1223989f2245c883690" />
+		<rom loadflag="continue" offset="0x400000" size="0x100000" />
+		<rom loadflag="load16_byte" name="040s01.c2" offset="0x1" size="0x100000" crc="5f5105ff" sha1="9534a19a2ec6a5e314b2b42f1f298e5065f4bea2" />
+		<rom loadflag="continue" offset="0x400001" size="0x100000" />
+		<rom loadflag="load16_byte" name="040s01.c3" offset="0x200000" size="0x80000" crc="7a846578" sha1="c6b9cbc5eed8b8f542cba14dc79b2b3f347cd862" />
+		<rom loadflag="load16_byte" name="040s01.c4" offset="0x200001" size="0x80000" crc="15eba55e" sha1="95d9f2a3330798bfe5ff48b02a3459e7aa7c4ad5" />
+		</dataarea>
+	</part>
+</software>

@@ -1,0 +1,18 @@
+<software name="outrunn">
+	<description>Out Run (Neo-Geo port, v2.1.1)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x800000">
+		<rom loadflag="load16_word_swap" name="997.p1" offset="0x0" size="0x800000" crc="d0f0cff1" sha1="8b835f7d922c8fe565ae5e4390295c85ffc0fbbd" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="997.v1" offset="0x0" size="0x1000000" crc="8c25d052" sha1="15bc7e494b93934713aefd01c0cc418402af6b8b" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000000">
+		<rom loadflag="load16_byte" name="997.c1" offset="0x0" size="0x2000000" crc="c99d6c9b" sha1="1ad84c328a4a2961a5dac5b4bf7642ecc14a0928" />
+		<rom loadflag="load16_byte" name="997.c2" offset="0x1" size="0x2000000" crc="de9dc4e9" sha1="06b926c85eb0873b961c671989f80614279d9246" />
+		</dataarea>
+	</part>
+</software>

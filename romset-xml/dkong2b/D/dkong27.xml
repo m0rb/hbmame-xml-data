@@ -1,0 +1,32 @@
+<software name="dkong27" cloneof="dkong">
+	<description>Popeye&#x27;s Beer Barrel Attack</description>
+	<year>2026</year>
+	<publisher>Stuey</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x5000">
+		<rom name="s27.5et" offset="0x0" size="0x1000" crc="0b08292a" sha1="7ee7218931b991dd57477d22555406a978bee7ae" />
+		<rom name="s27.5ct" offset="0x1000" size="0x1000" crc="d326599b" sha1="94c7382604d0a123a442d53f9641f366dfbb7631" />
+		<rom name="s27.5bt" offset="0x2000" size="0x1000" crc="d071e536" sha1="a14871119d708710f34d2d599090839b720c8525" />
+		<rom name="s27.5at" offset="0x3000" size="0x1000" crc="327cb4de" sha1="190bd781d85304c55b3808afbdf30c0999f8a23a" />
+		</dataarea>
+		<dataarea name="gfx1" size="0x1000">
+		<rom name="s27.5h" offset="0x0" size="0x800" crc="186d3b47" sha1="5c0e420bdd2299e716912e907f05d0996e098c17" />
+		<rom name="s27.3pt" offset="0x800" size="0x800" crc="ac1a3e65" sha1="5c4af62a57d03cadb1ac60b9a81d765cabbfa684" />
+		</dataarea>
+		<dataarea name="gfx2" size="0x2000">
+		<rom name="s27.4m" offset="0x0" size="0x800" crc="18e1e8a1" sha1="52c196e6c11be98dc44d2c6b027d9d9c671761f0" />
+		<rom name="s27.4n" offset="0x800" size="0x800" crc="cf201ef5" sha1="433ed8bc9ab8bd3b50c019287ac19d501c18d588" />
+		<rom name="s27.4r" offset="0x1000" size="0x800" crc="887e7596" sha1="00ed49bfc3f55e30bd2f0fa4d04e5d2472db223c" />
+		<rom name="s27.4s" offset="0x1800" size="0x800" crc="b7de1eff" sha1="1f067ad7e143925058d5b3cd4d712d9838da98b9" />
+		</dataarea>
+		<dataarea name="proms" size="0x300">
+		<rom name="s27.2k" offset="0x0" size="0x100" crc="102b7710" sha1="6bf1f416fe44c1b6f272ac63fb24e78869b5396f" />
+		<rom name="s27.2j" offset="0x100" size="0x100" crc="0d2309ee" sha1="5b6f9ad4128943653f9addcbc49aadc972853211" />
+		<rom name="v-5e.bpr" offset="0x200" size="0x100" crc="b869b8f5" sha1="c2bdccbf2654b64ea55cd589fd21323a9178a660" />
+		</dataarea>
+		<dataarea name="soundcpu" size="0x1800">
+		<rom name="s_3i_b.bin" offset="0x0" size="0x800" crc="45a4ed06" sha1="144d24464c1f9f01894eb12f846952290e6e32ef" />
+		<rom name="s_3j_b.bin" offset="0x1000" size="0x800" crc="4743fe92" sha1="6c82b57637c0212a580591397e6a5a1718f19fd2" />
+		</dataarea>
+	</part>
+</software>

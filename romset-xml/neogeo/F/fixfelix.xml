@@ -1,0 +1,18 @@
+<software name="fixfelix">
+	<description>Fix-it Felix Jr (Neo-Geo port, 2026-11-23)</description>
+	<year>2026</year>
+	<publisher>Zanac79</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom loadflag="load16_word_swap" name="576.p1" offset="0x0" size="0x100000" crc="25ab8046" sha1="d59d4a6f17694514432652c3826487d389bd4ad0" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x200000">
+		<rom name="576.v1" offset="0x0" size="0x200000" crc="155e48bc" sha1="697e07fadf851738ff6cdcc7b3e59eff30e4d3fb" />
+		</dataarea>
+		<dataarea name="sprites" size="0x200000">
+		<rom loadflag="load16_byte" name="576.c1" offset="0x0" size="0x100000" crc="7a877af9" sha1="d5fc1f6ce68ee233543ddb9df0184c4e10bbfa9b" />
+		<rom loadflag="load16_byte" name="576.c2" offset="0x1" size="0x100000" crc="00281fba" sha1="5dc53bed99f0d6e1a06629c25476f3abf0e7d70b" />
+		</dataarea>
+	</part>
+</software>

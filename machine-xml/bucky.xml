@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
+<softwarelist name="bucky" description="Bucky cartridges">
+<software name="bucky01">
+	<description>Bucky O&#x27;Hare (Portuguese)</description>
+	<year>2026</year>
+	<publisher>Daniel Figueira</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x240000">
+		<rom loadflag="load16_byte" name="s01.173.q5" offset="0x0" size="0x40000" crc="f22048bb" sha1="d7d546e0094d48e6e9c10d69acccbd58610a28ed" />
+		<rom loadflag="load16_byte" name="s01.173.q6" offset="0x1" size="0x40000" crc="fa155115" sha1="9d2ebc4050e13c5f2dd38ea79dd95e1c1dd31206" />
+		<rom loadflag="load16_byte" name="173a03.t5" offset="0x200000" size="0x20000" crc="cd724026" sha1="525445499604b713da4d8bc0a88e428654ceab95" />
+		<rom loadflag="load16_byte" name="173a04.t6" offset="0x200001" size="0x20000" crc="7dd54d6f" sha1="b0ee8ec445b92254bca881eefd4449972fed506a" />
+		</dataarea>
+		<dataarea name="eeprom" size="0x80">
+		<rom name="bucky.nv" offset="0x0" size="0x80" crc="6a5986f3" sha1="3efddeed261b09031c582e12318f00c2cbb214ea" />
+		</dataarea>
+		<dataarea name="k053246" size="0x800000">
+		</dataarea>
+		<dataarea name="k054539" size="0x400000">
+		<rom name="173a08.b6" offset="0x0" size="0x200000" crc="dcdded95" sha1="8eeb546a0b60a35a6dce36c5ee872e6c93c577c9" />
+		<rom name="173a09.a6" offset="0x200000" size="0x200000" crc="c93697c4" sha1="0528a604868267a30d281b822c187df118566691" />
+		</dataarea>
+		<dataarea name="k056832" size="0x200000">
+		</dataarea>
+		<dataarea name="soundcpu" size="0x40000">
+		<rom name="173a07.f5" offset="0x0" size="0x40000" crc="4cdaee71" sha1="bdc05d4475415f6fac65d7cdbc48df398e57845e" />
+		</dataarea>
+	</part>
+</software>
+</softwarelist>

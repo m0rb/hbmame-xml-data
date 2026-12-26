@@ -1,0 +1,58 @@
+<software name="mk3trlgy" cloneof="umk3">
+	<description>Mortal Kombat Trilogy (Backport, 2026-12-20)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" endianness="little" size="0x200000">
+		<rom loadflag="load16_byte" name="mk3trlgy.u54" offset="0x0" size="0x100000" crc="b4af27b0" sha1="61f704b6572f71a4f286653f83555278b6e3fbaf" />
+		<rom loadflag="load16_byte" name="mk3trlgy.u63" offset="0x1" size="0x100000" crc="f8bc5fda" sha1="0386ac3a436c053ee9d6dbbd515d580bf3c9bcee" />
+		</dataarea>
+		<dataarea name="dcs" endianness="little" size="0x1000000">
+		<rom loadflag="load16_byte" name="l2.0_mortal_kombat_3_u2_ultimate.u2" offset="0x0" size="0x100000" crc="4bcc5351" sha1="09e36d3f4f282b53e05d0ee6aa28335c27c403ea" />
+		<rom loadflag="load16_byte" name="l1_mortal_kombat_3_u3_music_spch.u3" offset="0x200000" size="0x100000" crc="856fe411" sha1="6165ebecfce7500e948d84492ffa19eed7f47091" />
+		<rom loadflag="load16_byte" name="l1_mortal_kombat_3_u4_music_spch.u4" offset="0x400000" size="0x100000" crc="428a406f" sha1="e70ec83cd054de0da1e178720ed0035b8887f797" />
+		<rom loadflag="load16_byte" name="l1_mortal_kombat_3_u5_music_spch.u5" offset="0x600000" size="0x100000" crc="3b98a09f" sha1="edf1d02a56dcf3349e6b4bb4097acfe7592305f4" />
+		<rom loadflag="load16_byte" name="mk3trlgy.u6" offset="0x800000" size="0x100000" crc="74450131" sha1="44a097bd4b48d19e976f3d7e79f65263bad703c7" />
+		<rom loadflag="load16_byte" name="mk3trlgy.u7" offset="0xa00000" size="0x100000" crc="4636f7e8" sha1="14d589ee617ad69da89bda511eb19306c82dc06b" />
+		<rom loadflag="load16_byte" name="mk3trlgy.u8" offset="0xc00000" size="0x100000" crc="b2df249d" sha1="70758753af08a1e5ed0dac83415bab89ab086f75" />
+		<rom loadflag="load16_byte" name="mk3trlgy.u9" offset="0xe00000" size="0x100000" crc="956bac74" sha1="bf0b121670df23f2cc64302d9f215e7c81187bbb" />
+		</dataarea>
+		<dataarea name="serial_security:pic" size="0x1009">
+		<rom name="463_mk3_ultimate.u64" offset="0x0" size="0x1009" crc="4f425218" sha1="7f26045ed2c9ca94fadcb673ce10f28208aa720e" />
+		</dataarea>
+		<dataarea name="video" size="0x2000000">
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u133_game_rom.u133" offset="0x0" size="0x100000" crc="79b94667" sha1="31bba640c351fdccc6685cadb74dd79a3f910ce8" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u132_game_rom.u132" offset="0x1" size="0x100000" crc="13e95228" sha1="405b05f5a5a55667c2be17d4b399129bdacefd90" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u131_game_rom.u131" offset="0x2" size="0x100000" crc="41001e30" sha1="2cec91116771951c0380cec5debf4cbb40c14c61" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u130_game_rom.u130" offset="0x3" size="0x100000" crc="49379dd7" sha1="e6dfab4e23d9cc38ae56c1bbf10ccd160e8fad5e" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u129_game_rom.u129" offset="0x400000" size="0x100000" crc="a8b41803" sha1="9697e35e8bb51d6d36b1d7ae47377b446e57682f" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u128_game_rom.u128" offset="0x400001" size="0x100000" crc="b410d72f" sha1="ac5c1c6f744186540f4ab100d9bd4ce6007e600b" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u127_game_rom.u127" offset="0x400002" size="0x100000" crc="bd985be7" sha1="f5183abea2e5eb2c2c8cefa72c9ed321679f5128" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u126_game_rom.u126" offset="0x400003" size="0x100000" crc="e7c32cf4" sha1="94ea7b2eed7dae66f5dd676c20d6b360140e3e0e" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u125_game_rom.u125" offset="0x800000" size="0x100000" crc="9a52227e" sha1="0474a14fa8dbfea0b0889c1d1756b86391683558" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u124_game_rom.u124" offset="0x800001" size="0x100000" crc="5c750ebc" sha1="45d68af1a56994376e086d840502453c8d6be700" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u123_game_rom.u123" offset="0x800002" size="0x100000" crc="f0ab88a8" sha1="cdc9dc12e162255845c6627b1e35182b7e8502d0" />
+		<rom loadflag="load32_byte" name="l1_mortal_kombat_3_u122_game_rom.u122" offset="0x800003" size="0x100000" crc="9b87cdac" sha1="a5f8db559293978f23e6f105543d8b2e170a2e0d" />
+		<rom loadflag="load32_byte" name="umk-u121.bin" offset="0xc00000" size="0x100000" crc="cc4b95db" sha1="3d53180eec649e9616c4b87db55573f12d9bfee3" />
+		<rom loadflag="load32_byte" name="umk-u120.bin" offset="0xc00001" size="0x100000" crc="1c8144cd" sha1="77cdc1eaf630ccb7233f5532f8b08191d00f0816" />
+		<rom loadflag="load32_byte" name="umk-u119.bin" offset="0xc00002" size="0x100000" crc="5f10c543" sha1="24dc83b7aa531ebd399258ffa7b2e028f1c4a28e" />
+		<rom loadflag="load32_byte" name="umk-u118.bin" offset="0xc00003" size="0x100000" crc="de0c4488" sha1="227cab34798c440b2a45223567113df5f17d913f" />
+		<rom loadflag="load32_byte" name="umk-u113.bin" offset="0x1400000" size="0x100000" crc="99d74a1e" sha1="ed3068afa98287ea290d1f537f5009d3b6d683da" />
+		<rom loadflag="load32_byte" name="umk-u112.bin" offset="0x1400001" size="0x100000" crc="b5a46488" sha1="dbf22e55d200eb9ff550f48b223cf0c6114a9357" />
+		<rom loadflag="load32_byte" name="umk-u111.bin" offset="0x1400002" size="0x100000" crc="a87523c8" sha1="e70b7599fef82001f762fc2c48f7b85474431ccc" />
+		<rom loadflag="load32_byte" name="umk-u110.bin" offset="0x1400003" size="0x100000" crc="0038f205" sha1="059c1c71a2d92ee6db36c09831d213a48a7e81d0" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u109" offset="0x1800000" size="0x100000" crc="cba21901" sha1="f17c61e0dec30b0fcbb009e02aef33304ae5c7c8" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u108" offset="0x1800001" size="0x100000" crc="3865b501" sha1="02e1201d526fd78d5637afd5a823229309a22be0" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u107" offset="0x1800002" size="0x100000" crc="ce026271" sha1="77113a1bda40fd684e0666aeb5dd2374910c01d7" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u106" offset="0x1800003" size="0x100000" crc="61b0e9da" sha1="a317acafa7dded27f75bd416c816dd3b87c0f93f" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u105" offset="0x1c00000" size="0x100000" crc="bd7b9467" sha1="31839ce7330188f53ae6b414404c6d9c7a84aafb" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u104" offset="0x1c00001" size="0x100000" crc="5160673f" sha1="fbba3f0072a12b258c427021a815cef78941b9c9" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u103" offset="0x1c00002" size="0x100000" crc="16b519a5" sha1="f793e682633d457f1f5b075adbd30f54fd7380ff" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u102" offset="0x1c00003" size="0x100000" crc="389e6c48" sha1="1cbe1fa2a84168a1133f5d46557c09f69e2fc81d" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u117" offset="0x1000000" size="0x100000" crc="685f439b" sha1="dca6879b08ccb9dda08872bd467ea6670dda8e36" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u116" offset="0x1000001" size="0x100000" crc="c01ad967" sha1="69627a60507cb677e6f8f67bc1b1da4a1ad49068" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u115" offset="0x1000002" size="0x100000" crc="690c7ee9" sha1="0436b08ca3426b360cc5a873bf012456ab95a157" />
+		<rom loadflag="load32_byte" name="mk3trlgy.u114" offset="0x1000003" size="0x100000" crc="03833589" sha1="5bc84e4d1b2e293e2efc7095c1dd4098dfa082b2" />
+		</dataarea>
+	</part>
+</software>

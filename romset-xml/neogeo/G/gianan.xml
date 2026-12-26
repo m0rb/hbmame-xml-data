@@ -1,0 +1,19 @@
+<software name="gianan">
+	<description>Great Giana Sisters Remake (3-levels)</description>
+	<year>2026</year>
+	<publisher>PinballArcadeDruid</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom loadflag="load16_word_swap" name="f20.p1" offset="0x0" size="0x100000" crc="e3dee6d9" sha1="778237eee34fe1c1c1b7110dd8548864f2d1ab08" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x400000">
+		<rom name="f20.v1" offset="0x0" size="0x200000" crc="12c9523f" sha1="97f1344cad225453c9ad990f26cfa99a1237168d" />
+		<rom name="f20.v2" offset="0x200000" size="0x200000" crc="5ac058d6" sha1="a9ece1a2247bee297947e1107d744611c1c5bf55" />
+		</dataarea>
+		<dataarea name="sprites" size="0x200000">
+		<rom loadflag="load16_byte" name="f20.c1" offset="0x0" size="0x100000" crc="7b21c5e5" sha1="1e5c9ff93d6fc290f914fa8d64aefe222eb21431" />
+		<rom loadflag="load16_byte" name="f20.c2" offset="0x1" size="0x100000" crc="d0d575c7" sha1="56bb92d2a28d6361e71f8963ee2cc0c3f9ed3d54" />
+		</dataarea>
+	</part>
+</software>
