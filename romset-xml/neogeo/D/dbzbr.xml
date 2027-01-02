@@ -1,0 +1,19 @@
+<software name="dbzbr">
+	<description>Dragon Ball Z L&#x27;Appel du Destin (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>Denymetanol</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="573.p1" offset="0x0" size="0x100000" crc="2d1164c0" sha1="4e68b00a98377d4e99e1ddc6dcb184ff3db527cb" />
+		<rom loadflag="load16_word_swap" name="573.p2" offset="0x100000" size="0x100000" crc="1ed9a7b8" sha1="641b10d7525768e48d3efb95b54b04cc0fe16143" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x800000">
+		<rom name="573.v1" offset="0x0" size="0x800000" crc="5a554d58" sha1="eb3fa9f8ad032198989770c554809007ef752539" />
+		</dataarea>
+		<dataarea name="sprites" size="0x1000000">
+		<rom loadflag="load16_byte" name="573.c1" offset="0x0" size="0x800000" crc="c73714cc" sha1="de0662e1b88101d96842b55b3aaa25751d34bf8f" />
+		<rom loadflag="load16_byte" name="573.c2" offset="0x1" size="0x800000" crc="bc62e4b1" sha1="8b4f29d779ec7fc95e4bd2e5f4444b7a09d24373" />
+		</dataarea>
+	</part>
+</software>

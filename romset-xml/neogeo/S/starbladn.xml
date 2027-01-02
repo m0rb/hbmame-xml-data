@@ -1,0 +1,21 @@
+<software name="starbladn">
+	<description>Star Blade (Neo-Geo port, v0.1.2)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x800000">
+		<rom loadflag="load16_word_swap" name="974.p1" offset="0x0" size="0x100000" crc="c019af04" sha1="94d863ea2e3d4701e5bf9c117060dbbdd66192f6" />
+		<rom loadflag="load16_word_swap" name="974.p2" offset="0x100000" size="0x400000" crc="688142fb" sha1="11b8cdd8ad970778d2437cba7985f543a1d85049" />
+		<rom loadflag="load16_word_swap" name="974.p3" offset="0x500000" size="0x200000" crc="266fab90" sha1="128be65b0c88c743df47119a1554044eef8dbdd9" />
+		<rom loadflag="load16_word_swap" name="974.p4" offset="0x700000" size="0x100000" crc="c6dde866" sha1="4af22164787ada43319d4cddc880c2b44936b501" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x800000">
+		<rom name="974.v1" offset="0x0" size="0x800000" crc="1e4bb857" sha1="b4fe7c95ac63900c33b450c0d86e3bbdf88101dd" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000000">
+		<rom loadflag="load16_byte" name="974.c1" offset="0x0" size="0x2000000" crc="cf995883" sha1="a6f16c45d6bcad025617ceaf339a2946fee0177c" />
+		<rom loadflag="load16_byte" name="974.c2" offset="0x1" size="0x2000000" crc="6392fa57" sha1="39b9c280827c78b2ee1bb7de7bf0e6b55c2ca905" />
+		</dataarea>
+	</part>
+</software>

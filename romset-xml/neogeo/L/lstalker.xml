@@ -1,0 +1,20 @@
+<software name="lstalker">
+	<description>Land Stalker (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>Halebop17</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="568.p1" offset="0x0" size="0x100000" crc="1b2c44cb" sha1="e9863ffcb458db7fb81350bd06c48ba991c9b466" />
+		<rom loadflag="load16_word_swap" name="568.p2" offset="0x100000" size="0x100000" crc="df9b53ce" sha1="f7cc3d7b89390451df2ece542bcfb1859fbeb6b0" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="568.v1" offset="0x0" size="0x800000" crc="90539349" sha1="6eb2822b52dbaec313b0e6e65e9d7152ef88972d" />
+		<rom name="568.v2" offset="0x800000" size="0x800000" crc="6f3e83af" sha1="1b091065bd922ac487ed5460e317eae5752d7222" />
+		</dataarea>
+		<dataarea name="sprites" size="0x800000">
+		<rom loadflag="load16_byte" name="568.c1" offset="0x0" size="0x400000" crc="96f7d379" sha1="144745bc8a9fc4de233abc2ad01c8982719bd501" />
+		<rom loadflag="load16_byte" name="568.c2" offset="0x1" size="0x400000" crc="c71e6a04" sha1="09aba88a518a6e0fbf6227e65a2d1e3108d095a4" />
+		</dataarea>
+	</part>
+</software>

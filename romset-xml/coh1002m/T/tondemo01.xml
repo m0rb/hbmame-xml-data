@@ -1,0 +1,19 @@
+<software name="tondemo01" cloneof="tondemo">
+	<description>Incredible Crisis</description>
+	<year>2026</year>
+	<publisher>Kyle22</publisher>
+	<part name="cart">
+		<dataarea name="bankedroms" endianness="little" size="0x2800000">
+		<rom loadflag="load16_byte" name="u0119.s01" offset="0x1" size="0x100000" crc="24c3f3b2" sha1="c00aa6449b888787c6029833dd5ebde39b19e629" />
+		<rom loadflag="load16_byte" name="u0120.s01" offset="0x0" size="0x100000" crc="2e1f3ddb" sha1="9c8b98603643cf52ac93bc7e3e0eb1caee5be09f" />
+		<rom name="tca-0.217" offset="0x800000" size="0x400000" crc="ef175910" sha1="b77aa9016804172d433d97d5fdc242a1361e941c" />
+		<rom name="tca-1.218" offset="0xc00000" size="0x400000" crc="c3474e8a" sha1="46dd0ae7cd2e54c639fe39d6965ef71ce6a1b921" />
+		<rom name="tca-2.219" offset="0x1000000" size="0x400000" crc="89b8e1a8" sha1="70c5f0f2d0a7869e29b62b32fa485f941b683678" />
+		<rom name="tca-3.220" offset="0x1400000" size="0x400000" crc="4fcf8032" sha1="3ea815548c3bda32b1d4e88454c29e5025431b1c" />
+		<rom name="tca-4.221" offset="0x1800000" size="0x400000" crc="c9e23f25" sha1="145d4e7f0cb67d2552559ce90305a56802a253f9" />
+		</dataarea>
+		<dataarea name="cat702_2" size="0x8">
+		<rom name="mg09" offset="0x0" size="0x8" crc="bb4a157c" sha1="8ea729c3c2694bee12292b9654b86ff6a9e45f94" />
+		</dataarea>
+	</part>
+</software>

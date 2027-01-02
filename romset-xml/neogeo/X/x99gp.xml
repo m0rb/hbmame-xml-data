@@ -1,0 +1,18 @@
+<software name="x99gp">
+	<description>X-99GP v0.1</description>
+	<year>2026</year>
+	<publisher>Format-c</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x100000">
+		<rom loadflag="load16_word_swap" name="518.p1" offset="0x0" size="0x100000" crc="01af9c99" sha1="ff6a2ac9b42bded85116ca4086f535319772659b" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="518.v1" offset="0x0" size="0x1000000" crc="2cc5ce28" sha1="67e4480580da3e236283bb066f7c93fa7c3ec543" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000000">
+		<rom loadflag="load16_byte" name="518.c1" offset="0x0" size="0x2000000" crc="d58904d7" sha1="907a055a5b6e8f211721e9e1b75501a6163277e8" />
+		<rom loadflag="load16_byte" name="518.c2" offset="0x1" size="0x2000000" crc="920b5ac3" sha1="e87e1b8b161e0247b2cd3e76a6ac69aef7550c51" />
+		</dataarea>
+	</part>
+</software>

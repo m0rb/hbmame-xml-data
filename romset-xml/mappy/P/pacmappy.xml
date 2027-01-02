@@ -1,0 +1,30 @@
+<software name="pacmappy">
+	<description>Pac-Mappy</description>
+	<year>2026</year>
+	<publisher>Stanimal</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x10000">
+		<rom name="mpx_3.1d" offset="0xa000" size="0x2000" crc="13adc886" sha1="9402af708158fefc871bda2561e3847223fd4a0c" />
+		<rom name="mp1_2.1c" offset="0xc000" size="0x2000" crc="26cb26e0" sha1="c4602e2a8bb540d5e13d31841770ff72badd35ed" />
+		<rom name="mpx_1.1b" offset="0xe000" size="0x2000" crc="a0f0736e" sha1="769a30e3af9fcb32acd21e0254a1227bdcc5a54e" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000">
+		<rom loadflag="load16_byte" name="mp1_6.3m" offset="0x0" size="0x2000" crc="15808c67" sha1="99d8ef379eee9520605c45d5ed0c56817f6690ea" />
+		<rom loadflag="load16_byte" name="mp1_7.3n" offset="0x1" size="0x2000" crc="0100006c" sha1="1150f8a1de020c024383cdd5450f3ba20216a303" />
+		</dataarea>
+		<dataarea name="namco" size="0x100">
+		<rom name="mp1-3.3m" offset="0x0" size="0x100" crc="16a9166a" sha1="847cbaf7c88616576c410177e066ae1d792ac0ba" />
+		</dataarea>
+		<dataarea name="proms" size="0x220">
+		<rom name="mp1-5.5b" offset="0x0" size="0x20" crc="56531268" sha1="2e356706c07f43eeb67783fb122bdc7fed1b3589" />
+		<rom name="mp1-6.4c" offset="0x20" size="0x100" crc="50765082" sha1="f578e14f15783acb2073644db4a2f0d196cc0957" />
+		<rom name="mp1-7.5k" offset="0x120" size="0x100" crc="5396bd78" sha1="2e387e5d8b8cab005f67f821b4db65d0ae8bd362" />
+		</dataarea>
+		<dataarea name="sub" size="0x10000">
+		<rom name="mp1_4.1k" offset="0xe000" size="0x2000" crc="1528bd91" sha1="98c5a77c1bc3f149bd5b4a8b2cd36d9ef1986008" />
+		</dataarea>
+		<dataarea name="tiles" size="0x1000">
+		<rom name="mp1_5.3b" offset="0x0" size="0x1000" crc="bdf012b1" sha1="2f7f5f71b2834024d3875269eb658b944ad446fe" />
+		</dataarea>
+	</part>
+</software>

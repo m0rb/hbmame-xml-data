@@ -1,0 +1,19 @@
+<software name="dlairn">
+	<description>Dragon&#x27;s Lair (Neo-Geo port, v0.2.2)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x500000">
+		<rom loadflag="load16_word_swap" name="983.p1" offset="0x0" size="0x100000" crc="43a0c99f" sha1="ece92d1de2ed529f9d4b9f0e7b3dda3448202223" />
+		<rom loadflag="load16_word_swap" name="983.p2" offset="0x100000" size="0x400000" crc="f673513d" sha1="a4ed99767283abd6c08aa76ef4b45deb3f99cfdc" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="983.v1" offset="0x0" size="0x1000000" crc="d0759d20" sha1="9f7f3b9babddac831af428089da2c919da6646a1" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000000">
+		<rom loadflag="load16_byte" name="983.c1" offset="0x0" size="0x2000000" crc="1887f7cc" sha1="15aadb3749bb166a03c607e8235a61cd6f5f895c" />
+		<rom loadflag="load16_byte" name="983.c2" offset="0x1" size="0x2000000" crc="d0df94cb" sha1="258efd3c51c157fa7709ad2949afb7942c30b7ec" />
+		</dataarea>
+	</part>
+</software>

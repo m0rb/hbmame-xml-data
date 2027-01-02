@@ -1,0 +1,22 @@
+<software name="crs68k">
+	<description>Neo Cho Ren Sha 68k (Neo-Geo port, v1)</description>
+	<year>2026</year>
+	<publisher>Todd Gill</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="681.p1" offset="0x0" size="0x100000" crc="46230534" sha1="f72f7fe0d10b388f17ab70fd6719354ea3c43495" />
+		<rom loadflag="load16_word_swap" name="681.p2" offset="0x100000" size="0x100000" crc="c20cc904" sha1="a74fc7168fc28001a5c61152e573991d1d5cb701" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="681.v1" offset="0x0" size="0x400000" crc="3dc5babc" sha1="657dc221dcea812a4650974e4ec55486673a3690" />
+		<rom name="681.v2" offset="0x400000" size="0x400000" crc="a7b34fc6" sha1="26daffd405aab7535246accf42b4d0e063fde8dc" />
+		<rom name="681.v3" offset="0x800000" size="0x400000" crc="95e70f95" sha1="d525c4a3fd468be179526ecde2eff333eae73ff0" />
+		<rom name="681.v4" offset="0xc00000" size="0x400000" crc="9a815ef5" sha1="cfd3d660d922232fb2fb09fbc952c691b10969aa" />
+		</dataarea>
+		<dataarea name="sprites" size="0x200000">
+		<rom loadflag="load16_byte" name="681.c1" offset="0x0" size="0x100000" crc="578c470b" sha1="aaf7efd6338f62a19eb7df6d4d49894d97646845" />
+		<rom loadflag="load16_byte" name="681.c2" offset="0x1" size="0x100000" crc="9c4db8a9" sha1="f9ca4b3fdec5b10ae0828327fcbf7a58963c9a06" />
+		</dataarea>
+	</part>
+</software>

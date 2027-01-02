@@ -1,0 +1,18 @@
+<software name="neobk3d">
+	<description>3D engine demo (v0.2.0)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x400000">
+		<rom loadflag="load16_word_swap" name="e47.p1" offset="0x0" size="0x400000" crc="276c8724" sha1="cfa4a66e2d49424a23790050d760f6d4633255bc" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x800000">
+		<rom name="e47.v1" offset="0x0" size="0x800000" crc="fdbad6e9" sha1="8141aa40f3a3264b9c48f56427136390cc2c43d4" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000000">
+		<rom loadflag="load16_byte" name="e47.c1" offset="0x0" size="0x2000000" crc="57caa8b3" sha1="5bcf95b167039b1aba405fc46624744b12dab5bd" />
+		<rom loadflag="load16_byte" name="e47.c2" offset="0x1" size="0x2000000" crc="17fcce57" sha1="3298707176805ecba3ac1a98b38847a0129e0d00" />
+		</dataarea>
+	</part>
+</software>

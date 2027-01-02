@@ -1,0 +1,22 @@
+<software name="mwiv">
+	<description>Monster World IV (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>Halebop17</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="570.p1" offset="0x0" size="0x100000" crc="a00a0b6b" sha1="3d87d503bdba451c6d5406f9d10f0e7c65978369" />
+		<rom loadflag="load16_word_swap" name="570.p2" offset="0x100000" size="0x100000" crc="48f9d1cd" sha1="a6a5d87d3d319d20c911e52746f0085c1fcb7ff5" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="570.v1" offset="0x0" size="0x800000" crc="e866291d" sha1="44561027fcfc503d57f0c1b9ce07bd8edc0d69a6" />
+		<rom name="570.v2" offset="0x800000" size="0x800000" crc="c56e9726" sha1="85eaa8afbdacc168b2d231c42ce8134266bc4a16" />
+		</dataarea>
+		<dataarea name="sprites" size="0x2000000">
+		<rom loadflag="load16_byte" name="570.c1" offset="0x0" size="0x800000" crc="4831114b" sha1="afb289fb553f4091ed7f4286252a2a4c0c548bf9" />
+		<rom loadflag="load16_byte" name="570.c2" offset="0x1" size="0x800000" crc="fba64f54" sha1="e4c350202cb4567869be42a7e36c7bcb5b3d3de4" />
+		<rom loadflag="load16_byte" name="570.c3" offset="0x1000000" size="0x800000" crc="fe1ab95a" sha1="f1a1bd7d81f95a7093d75de5234fc868279a61d7" />
+		<rom loadflag="load16_byte" name="570.c4" offset="0x1000001" size="0x800000" crc="9d23cc5a" sha1="decaa70d4b8efa04249e514f9bb5eeea593607bc" />
+		</dataarea>
+	</part>
+</software>

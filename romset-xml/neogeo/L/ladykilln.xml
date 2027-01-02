@@ -1,0 +1,19 @@
+<software name="ladykilln">
+	<description>Lady Killer (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>Halebop17</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom name="567.p1" offset="0x0" size="0x100000" crc="eb153fcb" sha1="e4b7ba8476f0cc123f4120c929a817417b6c46fe" />
+		<rom name="567.p2" offset="0x100000" size="0x100000" crc="a982d46d" sha1="0517706408f560bcbdfbc83f3b4ea714494a0a38" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0xa00000">
+		<rom name="567.v1" offset="0x0" size="0xa00000" crc="97f2ef16" sha1="23f2ef19260bc74037041b12e9e2bfc2101806cf" />
+		</dataarea>
+		<dataarea name="sprites" size="0x400000">
+		<rom loadflag="load16_byte" name="567.c1" offset="0x0" size="0x200000" crc="af178cca" sha1="2c0ad332299960e597f28d7a5fdadce46c130abe" />
+		<rom loadflag="load16_byte" name="567.c2" offset="0x1" size="0x200000" crc="e6a45450" sha1="a4739ab6655e6eed8e74a7d38f71e1d70f878250" />
+		</dataarea>
+	</part>
+</software>

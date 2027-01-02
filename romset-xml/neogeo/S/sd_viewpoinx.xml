@@ -1,0 +1,11 @@
+<software name="sd_viewpoinx">
+	<description>Viewpoint X</description>
+	<year>2026</year>
+	<publisher>Nasprich</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x1b41000">
+		<rom name="viewpoinx.neo" offset="0x0" size="0xb41000" crc="6148505c" sha1="25ff55fcb54a2082cb3695f15c6047fbd2034f84" />
+		</dataarea>
+	</part>
+</software>

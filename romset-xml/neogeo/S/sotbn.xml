@@ -1,0 +1,19 @@
+<software name="sotbn">
+	<description>Shadow of the Beast (Neo-Geo port, v1.0.6)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x500000">
+		<rom loadflag="load16_word_swap" name="998.p1" offset="0x0" size="0x100000" crc="08da971c" sha1="f3915fe4c7fb829a084f344635d4fb95bfe70ea6" />
+		<rom loadflag="load16_word_swap" name="998.p2" offset="0x100000" size="0x400000" crc="2e7a9d52" sha1="65fdf1545f2d0f6a13dd33299754831957251235" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="998.v1" offset="0x0" size="0x1000000" crc="92292c8f" sha1="167c707d1ddd249facada278865d157f0baaa188" />
+		</dataarea>
+		<dataarea name="sprites" size="0x400000">
+		<rom loadflag="load16_byte" name="998.c1" offset="0x0" size="0x200000" crc="b0de740b" sha1="4e63a49d51a19291045a1cb2d4c74481c7687165" />
+		<rom loadflag="load16_byte" name="998.c2" offset="0x1" size="0x200000" crc="0ab74c25" sha1="afbb6043f813782098576eb60079db1cb2b5d645" />
+		</dataarea>
+	</part>
+</software>

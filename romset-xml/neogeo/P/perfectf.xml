@@ -1,0 +1,18 @@
+<software name="perfectf">
+	<description>Perfect Fighter, the (demo v7)</description>
+	<year>2026</year>
+	<publisher>Towea Studio</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="527.p1" offset="0x0" size="0x200000" crc="a3bc0fa7" sha1="922fb476e4488f9f1e6803e432f96a3b943f078e" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="527.v1" offset="0x0" size="0x1000000" crc="04dabe84" sha1="ca3ed811434fb974ac32b3ef65a5570e754e1eaf" />
+		</dataarea>
+		<dataarea name="sprites" size="0x2000000">
+		<rom loadflag="load16_byte" name="527.c1" offset="0x0" size="0x1000000" crc="ef0461cb" sha1="63f491720b7e7c1177066823869653371096c8c0" />
+		<rom loadflag="load16_byte" name="527.c2" offset="0x1" size="0x1000000" crc="77eb34ff" sha1="1fb43effe6990363d7e5c0a3cb89936e7e4defe4" />
+		</dataarea>
+	</part>
+</software>

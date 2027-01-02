@@ -1,0 +1,19 @@
+<software name="future27">
+	<description>2027 the future is now demo (v0.1.0)</description>
+	<year>2027</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="e49.p1" offset="0x0" size="0x100000" crc="c6475a5f" sha1="4cfc32ec3eba6fb061efe6ce87a04200e59fb33f" />
+		<rom loadflag="load16_word_swap" name="e49.p2" offset="0x100000" size="0x100000" crc="79c3fd15" sha1="89bed125bedd45c70d01c36ebf49bb65e5c2662e" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x100000">
+		<rom name="e49.v1" offset="0x0" size="0x100000" crc="85185a5f" sha1="d24e3f2a779c4073b0bbc205379b9f11e3eee086" />
+		</dataarea>
+		<dataarea name="sprites" size="0x800000">
+		<rom loadflag="load16_byte" name="e49.c1" offset="0x0" size="0x400000" crc="e37b7907" sha1="0745d48addcac5412efebf83fa20402cebc3772b" />
+		<rom loadflag="load16_byte" name="e49.c2" offset="0x1" size="0x400000" crc="799bb4d6" sha1="01c1828c5474a48b4336170d9dfa41732fecf21a" />
+		</dataarea>
+	</part>
+</software>

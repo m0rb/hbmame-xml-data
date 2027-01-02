@@ -1,0 +1,18 @@
+<software name="thunderxn">
+	<description>Thunder Cross (Neo-Geo port, 2026-12-12)</description>
+	<year>2026</year>
+	<publisher>Saebaryo</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="566.p1" offset="0x0" size="0x200000" crc="8b1561dd" sha1="0aec1a729785d3f4b0477f86ba533863a893bd30" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="566.v1" offset="0x0" size="0x1000000" crc="b2f90690" sha1="9d06c52abee20ebe1246249114036032601375ce" />
+		</dataarea>
+		<dataarea name="sprites" size="0x200000">
+		<rom loadflag="load16_byte" name="566.c1" offset="0x0" size="0x100000" crc="3c9e37ae" sha1="6cf67acf58d7d52df750cc3b54174cfd203391aa" />
+		<rom loadflag="load16_byte" name="566.c2" offset="0x1" size="0x100000" crc="d0555bc8" sha1="48219192f4063ccc6b8cda55b5cb10ba17ea7c19" />
+		</dataarea>
+	</part>
+</software>

@@ -1,0 +1,11 @@
+<software name="sd_bbusters">
+	<description>Beast Busters (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>PepAlacant</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0xa41000">
+		<rom name="bbusters.neo" offset="0x0" size="0xa41000" crc="422f1321" sha1="1e5f000a3728e1a27a3c92ee47e3dbd938f4e396" />
+		</dataarea>
+	</part>
+</software>

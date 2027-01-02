@@ -1,0 +1,19 @@
+<software name="projectz">
+	<description>Project Z (v1.0)</description>
+	<year>2026</year>
+	<publisher>Nasprich</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x900000">
+		<rom loadflag="load16_word_swap" name="572.p1" offset="0x0" size="0x100000" crc="c2b6c904" sha1="42db4be7fb73bcf5c16e7868f7c4f06d4e7a4325" />
+		<rom loadflag="load16_word_swap" name="572.p2" offset="0x100000" size="0x800000" crc="24372108" sha1="fe6a2b2e9594e2483c4aa67d01f11e8874b57b36" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="572.v1" offset="0x0" size="0x1000000" crc="6feb8f9a" sha1="711564d181cf4332908f8b50e3530522a3176153" />
+		</dataarea>
+		<dataarea name="sprites" size="0x4000000">
+		<rom loadflag="load16_byte" name="572.c1" offset="0x0" size="0x2000000" crc="dd3c8f9d" sha1="b2dc3a1fb766a4614d16559bd0cd80b0f4d52802" />
+		<rom loadflag="load16_byte" name="572.c2" offset="0x1" size="0x2000000" crc="ecfd1772" sha1="e4a132d9d2cc5ad2cb26248f6ae5f82de64aa79c" />
+		</dataarea>
+	</part>
+</software>

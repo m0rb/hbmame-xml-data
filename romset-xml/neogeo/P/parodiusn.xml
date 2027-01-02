@@ -1,0 +1,18 @@
+<software name="parodiusn">
+	<description>Parodius (Neo-Geo port)</description>
+	<year>2026</year>
+	<publisher>Halebop17</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x300000">
+		<rom loadflag="load16_word_swap" name="574.p1" offset="0x0" size="0x300000" crc="d85cd434" sha1="405d7c7795129b1a167c7c42252a57e372fbf2f5" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="574.v1" offset="0x0" size="0x1000000" crc="38b02b82" sha1="5860d87acdbbdb31e01255f1bddcf4734e2418fe" />
+		</dataarea>
+		<dataarea name="sprites" size="0x1000000">
+		<rom loadflag="load16_byte" name="574.c1" offset="0x0" size="0x800000" crc="cd6800d0" sha1="03fdd5c11bb9cf99f35dc733f22b78f9b513944b" />
+		<rom loadflag="load16_byte" name="574.c2" offset="0x1" size="0x800000" crc="995163bf" sha1="35ea7b129d4b24f727c5a3d9c435a04695ca6d08" />
+		</dataarea>
+	</part>
+</software>

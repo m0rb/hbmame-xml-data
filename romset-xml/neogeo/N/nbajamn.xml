@@ -1,0 +1,19 @@
+<software name="nbajamn">
+	<description>NBA Jam (Neo-Geo port, v0.2.10)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x800000">
+		<rom loadflag="load16_word_swap" name="950.p1" offset="0x0" size="0x100000" crc="3064dc0e" sha1="e507f6cc095f7344f8114bed6105a22afe89a80c" />
+		<rom loadflag="load16_word_swap" name="950.p2" offset="0x100000" size="0x700000" crc="1f249c1a" sha1="7a8417baa26a2825b1fe8f20e7cf9be52bd246c5" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="950.v1" offset="0x0" size="0x1000000" crc="459e4553" sha1="d94e8b5d13fa7b6e8423f5c14aa7b1022481d773" />
+		</dataarea>
+		<dataarea name="sprites" size="0x2000000">
+		<rom loadflag="load16_byte" name="950.c1" offset="0x0" size="0x1000000" crc="0d6f87f6" sha1="1aa3ec45de32e4a23e20ffb25e60cf2631ff5bc1" />
+		<rom loadflag="load16_byte" name="950.c2" offset="0x1" size="0x1000000" crc="a2a7349f" sha1="57f8c91cfda046f523354872d5f1a70ddb3c1ac9" />
+		</dataarea>
+	</part>
+</software>

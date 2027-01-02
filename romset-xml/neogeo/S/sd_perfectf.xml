@@ -1,0 +1,11 @@
+<software name="sd_perfectf">
+	<description>Perfect Fighter, the (demo v8)</description>
+	<year>2026</year>
+	<publisher>Towea Studio</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x3241000">
+		<rom name="perfectf.neo" offset="0x0" size="0x3241000" crc="99fbdc8e" sha1="33290ec40a5fd4db30def787f742014aa51581cd" />
+		</dataarea>
+	</part>
+</software>

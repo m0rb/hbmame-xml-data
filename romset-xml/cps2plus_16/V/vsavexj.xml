@@ -1,0 +1,34 @@
+<software name="vsavexj" cloneof="vsav">
+	<description>Vampire Savior EX (970519J, 2026-12-29)</description>
+	<year>2026</year>
+	<publisher>strygo</publisher>
+	<part name="cart">
+		<dataarea name="maincpu" size="0x800000">
+		<rom loadflag="load16_word_swap" name="vsexj.03d" offset="0x0" size="0x80000" crc="c1d29db9" sha1="b880aa89affb47749e1f2c904d224b37d5d6ff0a" />
+		<rom loadflag="load16_word_swap" name="vsexj.04d" offset="0x80000" size="0x80000" crc="74a195a4" sha1="ec22a4f1b0765b1bf9f1294a1c7a089a6a79cbaa" />
+		<rom loadflag="load16_word_swap" name="vsex.05a" offset="0x100000" size="0x80000" crc="2b02f280" sha1="044e6a1f6d26402deaa12f04b6d4c464fc19f273" />
+		<rom loadflag="load16_word_swap" name="vm3j.06b" offset="0x180000" size="0x80000" crc="2c4297e0" sha1="3a7103456ba3937f63c28dd42020cac1955b5741" />
+		<rom loadflag="load16_word_swap" name="vsexj.07b" offset="0x200000" size="0x80000" crc="0289e348" sha1="dd65563b9de0e42a417a1721e23f173beb99c359" />
+		<rom loadflag="load16_word_swap" name="vm3j.08a" offset="0x280000" size="0x80000" crc="5773e5c9" sha1="551afc5d921f9ef1fe928ca83d072b6a6105ab0e" />
+		<rom loadflag="load16_word_swap" name="vsex.09b" offset="0x300000" size="0x80000" crc="6428a025" sha1="1b683535e6d5f4ff81f66bbdf770e32a681d00cb" />
+		<rom loadflag="load16_word_swap" name="vsex.10b" offset="0x380000" size="0x80000" crc="4c5ee04b" sha1="9493deb9847f9976b4957431c88ee48cf75cdb05" />
+		<rom loadflag="load16_word_swap" name="vsexj.prg" offset="0x400000" size="0x400000" crc="d3a6bd35" sha1="4b3a6537c31c81fa14f7524efd361b9473bc2504" />
+		</dataarea>
+		<dataarea name="audiocpu" size="0x88000">
+		<rom name="vsex.01" offset="0x0" size="0x8000" crc="577efbea" sha1="004896d62d8ae5614fd5180bac466a5ea10a6ed8" />
+		<rom loadflag="continue" offset="0x10000" size="0x18000" />
+		<rom name="vm3.02" offset="0x28000" size="0x20000" crc="cc09faa1" sha1="2962ef0ceaf7e7279de3c421ea998763330eb43e" />
+		<rom name="vsex.z80" offset="0x48000" size="0x40000" crc="96b3dca0" sha1="5b302e45ed1f5cb591903351eddfc828b2b55265" />
+		</dataarea>
+		<dataarea name="gfx" size="0x4000000">
+		</dataarea>
+		<dataarea name="key" size="0x20">
+		<rom name="vsavj.key" offset="0x0" size="0x14" crc="36d28ab8" sha1="7de11dbe4a7ea0e8b68ab332f80e32cb6c1bf48e" />
+		</dataarea>
+		<dataarea name="qsound" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="vm3.11m" offset="0x0" size="0x400000" crc="e80e956e" sha1="74181fca4b764fb3c56ceef2cb4c6fd6c18ec4b6" />
+		<rom loadflag="load16_word_swap" name="vm3.12m" offset="0x400000" size="0x400000" crc="9cd71557" sha1="7059db25698a0b286314c5961c618f6d2e6f24a1" />
+		<rom loadflag="load16_word_swap" name="vsex.q3" offset="0x800000" size="0x800000" crc="2b748676" sha1="22f05e42136eeee50e3fb7d290634d5ca59264a6" />
+		</dataarea>
+	</part>
+</software>

@@ -1,0 +1,20 @@
+<software name="salamandn">
+	<description>Salamander (Neo-Geo port, 2026-12-13)</description>
+	<year>2026</year>
+	<publisher>Saebaryo</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="587.p1" offset="0x0" size="0x200000" crc="ff5268a7" sha1="a863b183e27bf8fffeeae3a0e432ca24dc72d5e1" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x800000">
+		<rom name="587.v1" offset="0x0" size="0x800000" crc="6356f351" sha1="5bf52c0d090d20e74110059a764c8786037bc082" />
+		</dataarea>
+		<dataarea name="sprites" size="0x1800000">
+		<rom loadflag="load16_byte" name="587.c1" offset="0x0" size="0x800000" crc="e2c70e79" sha1="c79da8bc22309fdb7eb0236ac36afac3dd8a9f1f" />
+		<rom loadflag="load16_byte" name="587.c2" offset="0x1" size="0x800000" crc="1848926e" sha1="3507041274d9eadfd521487e661668947de638d3" />
+		<rom loadflag="load16_byte" name="587.c3" offset="0x1000000" size="0x400000" crc="b5279b80" sha1="428ef322af79d03fa3dcbb009a0cf8742ed06f23" />
+		<rom loadflag="load16_byte" name="587.c4" offset="0x1000001" size="0x400000" crc="2f230a14" sha1="979c09453bdc32a8fd71b1ad5e907b2229ab3c93" />
+		</dataarea>
+	</part>
+</software>

@@ -1,0 +1,11 @@
+<software name="sd_chepi">
+	<description>Super Chepi Bros</description>
+	<year>2026</year>
+	<publisher>Mixerjdp</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x2d1000">
+		<rom name="chepi.neo" offset="0x0" size="0x2d1000" crc="fea95a8f" sha1="ab8beb16359c009f4afa82bcff9973f027150300" />
+		</dataarea>
+	</part>
+</software>

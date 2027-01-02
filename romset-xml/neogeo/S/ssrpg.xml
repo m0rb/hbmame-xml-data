@@ -1,0 +1,21 @@
+<software name="ssrpg">
+	<description>Samurai Spirits RPG (3 languages, v1.2)</description>
+	<year>2026</year>
+	<publisher>NicoKlem</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x1000000">
+		<rom loadflag="load16_word_swap" name="085.p1" offset="0x0" size="0x1000000" crc="2d333b17" sha1="ef1439572733bce3e23bb71d7d8328ffb53d0ace" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x1000000">
+		<rom name="085.v1" offset="0x0" size="0x1000000" crc="1f5dedcf" sha1="9b0a0725ad890881c5a22ffa737f41b5e97c2246" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcmb" size="0xc00000">
+		<rom name="085.v21" offset="0x0" size="0xc00000" crc="512e2c4c" sha1="7e8496bc270f81c9151b0156932420ce3ca88838" />
+		</dataarea>
+		<dataarea name="sprites" size="0x3300000">
+		<rom loadflag="load16_byte" name="085.c1" offset="0x0" size="0x1980000" crc="6665e6e4" sha1="84b0c7b8cdda79fe7feec6870edc9c1abaee741e" />
+		<rom loadflag="load16_byte" name="085.c2" offset="0x1" size="0x1980000" crc="da1b82cc" sha1="f84cd8f024e76b63e3066f3874d58349f354b1e1" />
+		</dataarea>
+	</part>
+</software>

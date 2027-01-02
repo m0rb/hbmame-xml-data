@@ -1,0 +1,11 @@
+<software name="sd_agony">
+	<description>Agony Reborn (WIP)</description>
+	<year>2026</year>
+	<publisher>No-Talent Team</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x5241000">
+		<rom name="agony.neo" offset="0x0" size="0x5241000" crc="caaf3889" sha1="b1bb65d5164bdbaa024e034f975858494730fd3b" />
+		</dataarea>
+	</part>
+</software>

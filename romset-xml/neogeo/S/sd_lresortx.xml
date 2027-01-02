@@ -1,0 +1,11 @@
+<software name="sd_lresortx">
+	<description>Last Resort X</description>
+	<year>2026</year>
+	<publisher>Nasprich</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x841000">
+		<rom name="lresortx.neo" offset="0x0" size="0x841000" crc="cc4b08d4" sha1="60c53ea45600afa285709d3b2b903dcfed45d04e" />
+		</dataarea>
+	</part>
+</software>

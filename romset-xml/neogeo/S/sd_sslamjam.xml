@@ -1,0 +1,11 @@
+<software name="sd_sslamjam">
+	<description>Sreet Slam, Jam Edition (v1.13)</description>
+	<year>2026</year>
+	<publisher>FourCo-OpPOP</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="user" size="0x1941000">
+		<rom name="sslamjam.neo" offset="0x0" size="0x1941000" crc="081c99ab" sha1="4033c017dd498fb9bd488827baf7b4b768fc9781" />
+		</dataarea>
+	</part>
+</software>

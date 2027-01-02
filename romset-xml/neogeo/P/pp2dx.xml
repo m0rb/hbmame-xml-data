@@ -1,0 +1,18 @@
+<software name="pp2dx">
+	<description>Pole Position II Deluxe (Neo-Geo port, v3.2.0)</description>
+	<year>2026</year>
+	<publisher>Bendk97</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="975s01.p1" offset="0x0" size="0x200000" crc="839bfae8" sha1="aa481fdc2d40d1063d8c60c0c1979cfd7c8ecf82" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x200000">
+		<rom name="975s01.v1" offset="0x0" size="0x200000" crc="9d563d0c" sha1="675fe949ad5519054651e4f91c2c4597a5bdef76" />
+		</dataarea>
+		<dataarea name="sprites" size="0x2000000">
+		<rom loadflag="load16_byte" name="975s01.c1" offset="0x0" size="0x1000000" crc="64fe6cc9" sha1="2b5d4df67eda971b10f99a4b9f4eb3530abfa591" />
+		<rom loadflag="load16_byte" name="975s01.c2" offset="0x1" size="0x1000000" crc="5fad8b70" sha1="2a4f0dcfabfb5951421fa84067cacfecda1fe01a" />
+		</dataarea>
+	</part>
+</software>

@@ -1,0 +1,18 @@
+<software name="lohtn">
+	<description>Legend of Hero Tonma (Neo-Geo port, v1.1)</description>
+	<year>2026</year>
+	<publisher>Nicoklem</publisher>
+	<sharedfeat name="compatibility" value="MVS,AES" />
+	<part name="cart" interface="neo_cart">
+		<dataarea name="maincpu" width="16" endianness="big" size="0x200000">
+		<rom loadflag="load16_word_swap" name="575.p1" offset="0x0" size="0x200000" crc="bb14d6e4" sha1="94a207e0377dd221d6a181cbe2ceffd7b6d32de8" />
+		</dataarea>
+		<dataarea name="ymsnd:adpcma" size="0x800000">
+		<rom name="575.v1" offset="0x0" size="0x800000" crc="ca14545b" sha1="b477bf6b56e46d39eb592478d6ce5947f97c55ae" />
+		</dataarea>
+		<dataarea name="sprites" size="0x200000">
+		<rom loadflag="load16_byte" name="575.c1" offset="0x0" size="0x100000" crc="de837408" sha1="d307efc786507065f20fe4bd3f101cfff0d44f7b" />
+		<rom loadflag="load16_byte" name="575.c2" offset="0x1" size="0x100000" crc="ad81d91b" sha1="9108fb23f6fc96b99bf3e6af39d7831268aaae79" />
+		</dataarea>
+	</part>
+</software>
